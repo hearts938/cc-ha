@@ -1,0 +1,1105 @@
+{"ts": "2026-11-16T10:00:03+03:00", "call_id": "c-000001", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:00:03+03:00", "call_id": "c-000001", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-01", "wait_s": 0.0}
+{"ts": "2026-11-16T10:00:08+03:00", "call_id": "c-000002", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:00:08+03:00", "call_id": "c-000002", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:00:09+03:00", "call_id": "c-000003", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:00:09+03:00", "call_id": "c-000003", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-03", "wait_s": 0.0}
+{"ts": "2026-11-16T10:00:11+03:00", "call_id": "c-000004", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:00:11+03:00", "call_id": "c-000004", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-04", "wait_s": 0.0}
+{"ts": "2026-11-16T10:00:49+03:00", "call_id": "c-000005", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:00:49+03:00", "call_id": "c-000005", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-05", "wait_s": 0.0}
+{"ts": "2026-11-16T10:00:50+03:00", "call_id": "c-000006", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:00:50+03:00", "call_id": "c-000006", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-06", "wait_s": 0.0}
+{"ts": "2026-11-16T10:01:00+03:00", "call_id": "c-000007", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:01:00+03:00", "call_id": "c-000007", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:01:02+03:00", "call_id": "c-000001", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-01", "talk_s": 58.2}
+{"ts": "2026-11-16T10:01:06+03:00", "call_id": "c-000008", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:01:06+03:00", "call_id": "c-000008", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:01:13+03:00", "call_id": "c-000002", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-02", "talk_s": 64.9}
+{"ts": "2026-11-16T10:01:21+03:00", "call_id": "c-000009", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:01:21+03:00", "call_id": "c-000009", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-09", "wait_s": 0.0}
+{"ts": "2026-11-16T10:01:42+03:00", "call_id": "c-000010", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:01:42+03:00", "call_id": "c-000010", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:01:44+03:00", "call_id": "c-000011", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:01:44+03:00", "call_id": "c-000011", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:01:52+03:00", "call_id": "c-000012", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:01:52+03:00", "call_id": "c-000012", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-12", "wait_s": 0.0}
+{"ts": "2026-11-16T10:01:58+03:00", "call_id": "c-000006", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-06", "talk_s": 68.5}
+{"ts": "2026-11-16T10:01:58+03:00", "call_id": "c-000007", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-07", "talk_s": 58.3}
+{"ts": "2026-11-16T10:02:01+03:00", "call_id": "c-000013", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:02:01+03:00", "call_id": "c-000013", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-13", "wait_s": 0.0}
+{"ts": "2026-11-16T10:02:12+03:00", "call_id": "c-000014", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:02:12+03:00", "call_id": "c-000014", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:02:17+03:00", "call_id": "c-000015", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:02:17+03:00", "call_id": "c-000015", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-15", "wait_s": 0.0}
+{"ts": "2026-11-16T10:02:18+03:00", "call_id": "c-000016", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:02:18+03:00", "call_id": "c-000016", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:02:23+03:00", "call_id": "c-000017", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:02:23+03:00", "call_id": "c-000017", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:02:45+03:00", "call_id": "c-000005", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-05", "talk_s": 116.7}
+{"ts": "2026-11-16T10:02:45+03:00", "call_id": "c-000018", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:02:45+03:00", "call_id": "c-000018", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-18", "wait_s": 0.0}
+{"ts": "2026-11-16T10:02:49+03:00", "call_id": "c-000019", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:02:49+03:00", "call_id": "c-000019", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-19", "wait_s": 0.0}
+{"ts": "2026-11-16T10:02:52+03:00", "call_id": "c-000020", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:02:52+03:00", "call_id": "c-000020", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:02:52+03:00", "call_id": "c-000021", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:02:52+03:00", "call_id": "c-000021", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-01", "wait_s": 0.0}
+{"ts": "2026-11-16T10:03:03+03:00", "call_id": "c-000004", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-04", "talk_s": 171.5}
+{"ts": "2026-11-16T10:03:03+03:00", "call_id": "c-000022", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:03:03+03:00", "call_id": "c-000022", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:03:26+03:00", "call_id": "c-000008", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-08", "talk_s": 140.4}
+{"ts": "2026-11-16T10:03:26+03:00", "call_id": "c-000023", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:03:26+03:00", "call_id": "c-000023", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:03:29+03:00", "call_id": "c-000010", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-10", "talk_s": 106.3}
+{"ts": "2026-11-16T10:03:31+03:00", "call_id": "c-000024", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:03:31+03:00", "call_id": "c-000024", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-06", "wait_s": 0.0}
+{"ts": "2026-11-16T10:03:36+03:00", "call_id": "c-000025", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:03:36+03:00", "call_id": "c-000025", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-05", "wait_s": 0.0}
+{"ts": "2026-11-16T10:03:49+03:00", "call_id": "c-000003", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-03", "talk_s": 220.7}
+{"ts": "2026-11-16T10:03:49+03:00", "call_id": "c-000016", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-16", "talk_s": 90.5}
+{"ts": "2026-11-16T10:03:56+03:00", "call_id": "c-000026", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:03:56+03:00", "call_id": "c-000026", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-04", "wait_s": 0.0}
+{"ts": "2026-11-16T10:04:01+03:00", "call_id": "c-000027", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:04:01+03:00", "call_id": "c-000027", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:04:02+03:00", "call_id": "c-000028", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:04:02+03:00", "call_id": "c-000028", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:04:02+03:00", "call_id": "c-000029", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:04:02+03:00", "call_id": "c-000029", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:04:03+03:00", "call_id": "c-000030", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:04:03+03:00", "call_id": "c-000030", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-03", "wait_s": 0.0}
+{"ts": "2026-11-16T10:04:06+03:00", "call_id": "c-000031", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:04:18+03:00", "call_id": "c-000009", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-09", "talk_s": 176.7}
+{"ts": "2026-11-16T10:04:18+03:00", "call_id": "c-000031", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-09", "wait_s": 12.6}
+{"ts": "2026-11-16T10:04:21+03:00", "call_id": "c-000032", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:04:23+03:00", "call_id": "c-000033", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:04:26+03:00", "call_id": "c-000018", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-18", "talk_s": 101.8}
+{"ts": "2026-11-16T10:04:26+03:00", "call_id": "c-000019", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-19", "talk_s": 97.2}
+{"ts": "2026-11-16T10:04:26+03:00", "call_id": "c-000032", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-19", "wait_s": 5.6}
+{"ts": "2026-11-16T10:04:26+03:00", "call_id": "c-000033", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-18", "wait_s": 3.2}
+{"ts": "2026-11-16T10:04:35+03:00", "call_id": "c-000034", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:04:37+03:00", "call_id": "c-000017", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-17", "talk_s": 133.9}
+{"ts": "2026-11-16T10:04:37+03:00", "call_id": "c-000034", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-17", "wait_s": 2.0}
+{"ts": "2026-11-16T10:04:37+03:00", "call_id": "c-000035", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:04:40+03:00", "call_id": "c-000015", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-15", "talk_s": 143.4}
+{"ts": "2026-11-16T10:04:40+03:00", "call_id": "c-000035", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-15", "wait_s": 2.8}
+{"ts": "2026-11-16T10:05:01+03:00", "call_id": "c-000036", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:05:01+03:00", "call_id": "c-000037", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:05:08+03:00", "call_id": "c-000038", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:05:10+03:00", "call_id": "c-000029", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-16", "talk_s": 67.8}
+{"ts": "2026-11-16T10:05:10+03:00", "call_id": "c-000036", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-16", "wait_s": 9.5}
+{"ts": "2026-11-16T10:05:17+03:00", "call_id": "c-000024", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-06", "talk_s": 105.1}
+{"ts": "2026-11-16T10:05:17+03:00", "call_id": "c-000037", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-06", "wait_s": 15.2}
+{"ts": "2026-11-16T10:05:38+03:00", "call_id": "c-000026", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-04", "talk_s": 101.7}
+{"ts": "2026-11-16T10:05:38+03:00", "call_id": "c-000038", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-04", "wait_s": 30.2}
+{"ts": "2026-11-16T10:05:42+03:00", "call_id": "c-000020", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-20", "talk_s": 170.3}
+{"ts": "2026-11-16T10:05:44+03:00", "call_id": "c-000039", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:05:44+03:00", "call_id": "c-000039", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:05:45+03:00", "call_id": "c-000040", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:05:46+03:00", "call_id": "c-000025", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-05", "talk_s": 130.2}
+{"ts": "2026-11-16T10:05:46+03:00", "call_id": "c-000040", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-05", "wait_s": 0.6}
+{"ts": "2026-11-16T10:05:47+03:00", "call_id": "c-000035", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-15", "talk_s": 66.9}
+{"ts": "2026-11-16T10:05:47+03:00", "call_id": "c-000041", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:05:47+03:00", "call_id": "c-000041", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-15", "wait_s": 0.6}
+{"ts": "2026-11-16T10:05:59+03:00", "call_id": "c-000012", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-12", "talk_s": 246.8}
+{"ts": "2026-11-16T10:06:06+03:00", "call_id": "c-000022", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-02", "talk_s": 182.1}
+{"ts": "2026-11-16T10:06:11+03:00", "call_id": "c-000014", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-14", "talk_s": 238.9}
+{"ts": "2026-11-16T10:06:14+03:00", "call_id": "c-000042", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:06:14+03:00", "call_id": "c-000042", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-12", "wait_s": 0.0}
+{"ts": "2026-11-16T10:06:17+03:00", "call_id": "c-000033", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-18", "talk_s": 110.7}
+{"ts": "2026-11-16T10:06:17+03:00", "call_id": "c-000043", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:06:17+03:00", "call_id": "c-000043", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:06:22+03:00", "call_id": "c-000044", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:06:22+03:00", "call_id": "c-000044", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:06:29+03:00", "call_id": "c-000027", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-08", "talk_s": 147.6}
+{"ts": "2026-11-16T10:06:31+03:00", "call_id": "c-000045", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:06:31+03:00", "call_id": "c-000045", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-18", "wait_s": 0.0}
+{"ts": "2026-11-16T10:06:38+03:00", "call_id": "c-000046", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:06:38+03:00", "call_id": "c-000046", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:06:38+03:00", "call_id": "c-000047", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:06:41+03:00", "call_id": "c-000038", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-04", "talk_s": 63.3}
+{"ts": "2026-11-16T10:06:41+03:00", "call_id": "c-000047", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-04", "wait_s": 2.9}
+{"ts": "2026-11-16T10:06:47+03:00", "call_id": "c-000048", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:06:48+03:00", "call_id": "c-000049", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:06:51+03:00", "call_id": "c-000050", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:06:58+03:00", "call_id": "c-000011", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-11", "talk_s": 313.7}
+{"ts": "2026-11-16T10:06:58+03:00", "call_id": "c-000048", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-11", "wait_s": 11.0}
+{"ts": "2026-11-16T10:07:13+03:00", "call_id": "c-000049", "event": "abandoned", "node": "pbx-02", "queue": "billing", "wait_s": 25.7}
+{"ts": "2026-11-16T10:07:15+03:00", "call_id": "c-000051", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:07:25+03:00", "call_id": "c-000039", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-20", "talk_s": 101.9}
+{"ts": "2026-11-16T10:07:25+03:00", "call_id": "c-000050", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-20", "wait_s": 34.5}
+{"ts": "2026-11-16T10:07:27+03:00", "call_id": "c-000052", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:07:33+03:00", "call_id": "c-000040", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-05", "talk_s": 106.9}
+{"ts": "2026-11-16T10:07:33+03:00", "call_id": "c-000051", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-05", "wait_s": 17.4}
+{"ts": "2026-11-16T10:07:35+03:00", "call_id": "c-000023", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-07", "talk_s": 249.0}
+{"ts": "2026-11-16T10:07:35+03:00", "call_id": "c-000052", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-07", "wait_s": 8.3}
+{"ts": "2026-11-16T10:07:39+03:00", "call_id": "c-000053", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:07:47+03:00", "call_id": "c-000028", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-10", "talk_s": 225.1}
+{"ts": "2026-11-16T10:07:47+03:00", "call_id": "c-000053", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-10", "wait_s": 8.0}
+{"ts": "2026-11-16T10:08:00+03:00", "call_id": "c-000013", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-13", "talk_s": 359.0}
+{"ts": "2026-11-16T10:08:08+03:00", "call_id": "c-000054", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:08:08+03:00", "call_id": "c-000054", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-13", "wait_s": 0.0}
+{"ts": "2026-11-16T10:08:09+03:00", "call_id": "c-000055", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:08:15+03:00", "call_id": "c-000055", "event": "abandoned", "node": "pbx-01", "queue": "general", "wait_s": 6.8}
+{"ts": "2026-11-16T10:08:16+03:00", "call_id": "c-000044", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-14", "talk_s": 113.9}
+{"ts": "2026-11-16T10:08:20+03:00", "call_id": "c-000056", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:08:20+03:00", "call_id": "c-000056", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:08:30+03:00", "call_id": "c-000057", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:08:37+03:00", "call_id": "c-000058", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:08:44+03:00", "call_id": "c-000059", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:08:45+03:00", "call_id": "c-000060", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:08:52+03:00", "call_id": "c-000031", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-09", "talk_s": 273.6}
+{"ts": "2026-11-16T10:08:52+03:00", "call_id": "c-000057", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-09", "wait_s": 21.3}
+{"ts": "2026-11-16T10:08:54+03:00", "call_id": "c-000061", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:08:58+03:00", "call_id": "c-000046", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-08", "talk_s": 139.4}
+{"ts": "2026-11-16T10:08:58+03:00", "call_id": "c-000047", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-04", "talk_s": 136.1}
+{"ts": "2026-11-16T10:08:58+03:00", "call_id": "c-000058", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-04", "wait_s": 20.4}
+{"ts": "2026-11-16T10:08:58+03:00", "call_id": "c-000059", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-08", "wait_s": 13.5}
+{"ts": "2026-11-16T10:09:00+03:00", "call_id": "c-000061", "event": "abandoned", "node": "pbx-01", "queue": "billing", "wait_s": 6.0}
+{"ts": "2026-11-16T10:09:03+03:00", "call_id": "c-000056", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-14", "talk_s": 42.9}
+{"ts": "2026-11-16T10:09:03+03:00", "call_id": "c-000060", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-14", "wait_s": 18.0}
+{"ts": "2026-11-16T10:09:06+03:00", "call_id": "c-000043", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-02", "talk_s": 169.5}
+{"ts": "2026-11-16T10:09:13+03:00", "call_id": "c-000053", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-10", "talk_s": 85.7}
+{"ts": "2026-11-16T10:09:15+03:00", "call_id": "c-000041", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-15", "talk_s": 208.2}
+{"ts": "2026-11-16T10:09:18+03:00", "call_id": "c-000052", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-07", "talk_s": 102.2}
+{"ts": "2026-11-16T10:09:23+03:00", "call_id": "c-000054", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-13", "talk_s": 74.8}
+{"ts": "2026-11-16T10:09:36+03:00", "call_id": "c-000062", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:09:36+03:00", "call_id": "c-000062", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:09:37+03:00", "call_id": "c-000063", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:09:37+03:00", "call_id": "c-000063", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:09:51+03:00", "call_id": "c-000034", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-17", "talk_s": 314.2}
+{"ts": "2026-11-16T10:10:01+03:00", "call_id": "c-000064", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:10:01+03:00", "call_id": "c-000064", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-15", "wait_s": 0.0}
+{"ts": "2026-11-16T10:10:02+03:00", "call_id": "c-000065", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:10:02+03:00", "call_id": "c-000065", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:10:04+03:00", "call_id": "c-000042", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-12", "talk_s": 230.1}
+{"ts": "2026-11-16T10:10:05+03:00", "call_id": "c-000051", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-05", "talk_s": 152.1}
+{"ts": "2026-11-16T10:10:13+03:00", "call_id": "c-000048", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-11", "talk_s": 195.9}
+{"ts": "2026-11-16T10:10:14+03:00", "call_id": "c-000060", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-14", "talk_s": 71.6}
+{"ts": "2026-11-16T10:10:15+03:00", "call_id": "c-000059", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-08", "talk_s": 76.8}
+{"ts": "2026-11-16T10:10:19+03:00", "call_id": "c-000058", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-04", "talk_s": 81.5}
+{"ts": "2026-11-16T10:10:30+03:00", "call_id": "c-000066", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:10:30+03:00", "call_id": "c-000066", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-13", "wait_s": 0.0}
+{"ts": "2026-11-16T10:10:38+03:00", "call_id": "c-000067", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:10:38+03:00", "call_id": "c-000067", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:10:40+03:00", "call_id": "c-000036", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-16", "talk_s": 329.9}
+{"ts": "2026-11-16T10:10:41+03:00", "call_id": "c-000050", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-20", "talk_s": 195.9}
+{"ts": "2026-11-16T10:10:41+03:00", "call_id": "c-000068", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:10:41+03:00", "call_id": "c-000068", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-12", "wait_s": 0.0}
+{"ts": "2026-11-16T10:10:54+03:00", "call_id": "c-000063", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-10", "talk_s": 77.7}
+{"ts": "2026-11-16T10:10:55+03:00", "call_id": "c-000069", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:10:55+03:00", "call_id": "c-000069", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-05", "wait_s": 0.0}
+{"ts": "2026-11-16T10:10:55+03:00", "call_id": "c-000070", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:10:55+03:00", "call_id": "c-000070", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:10:57+03:00", "call_id": "c-000071", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:10:57+03:00", "call_id": "c-000071", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:11:03+03:00", "call_id": "c-000062", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-02", "talk_s": 86.4}
+{"ts": "2026-11-16T10:11:15+03:00", "call_id": "c-000072", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:11:15+03:00", "call_id": "c-000072", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:11:27+03:00", "call_id": "c-000073", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:11:27+03:00", "call_id": "c-000073", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-04", "wait_s": 0.0}
+{"ts": "2026-11-16T10:11:29+03:00", "call_id": "c-000074", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:11:29+03:00", "call_id": "c-000074", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:11:30+03:00", "call_id": "c-000075", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:11:30+03:00", "call_id": "c-000075", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:11:32+03:00", "call_id": "c-000076", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:11:32+03:00", "call_id": "c-000076", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:11:35+03:00", "call_id": "c-000077", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:11:35+03:00", "call_id": "c-000077", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:11:45+03:00", "call_id": "c-000067", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-17", "talk_s": 67.1}
+{"ts": "2026-11-16T10:12:09+03:00", "call_id": "c-000078", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:12:09+03:00", "call_id": "c-000078", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:12:12+03:00", "call_id": "c-000072", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-08", "talk_s": 57.3}
+{"ts": "2026-11-16T10:12:16+03:00", "call_id": "c-000079", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:12:16+03:00", "call_id": "c-000079", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:12:19+03:00", "call_id": "c-000080", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:12:20+03:00", "call_id": "c-000065", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-07", "talk_s": 138.4}
+{"ts": "2026-11-16T10:12:20+03:00", "call_id": "c-000080", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-07", "wait_s": 1.6}
+{"ts": "2026-11-16T10:12:25+03:00", "call_id": "c-000069", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-05", "talk_s": 90.5}
+{"ts": "2026-11-16T10:12:27+03:00", "call_id": "c-000045", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-18", "talk_s": 356.3}
+{"ts": "2026-11-16T10:12:28+03:00", "call_id": "c-000081", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:12:28+03:00", "call_id": "c-000081", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-05", "wait_s": 0.0}
+{"ts": "2026-11-16T10:12:34+03:00", "call_id": "c-000068", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-12", "talk_s": 113.8}
+{"ts": "2026-11-16T10:12:37+03:00", "call_id": "c-000030", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-03", "talk_s": 514.9}
+{"ts": "2026-11-16T10:12:49+03:00", "call_id": "c-000082", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:12:49+03:00", "call_id": "c-000082", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-18", "wait_s": 0.0}
+{"ts": "2026-11-16T10:12:49+03:00", "call_id": "c-000083", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:12:49+03:00", "call_id": "c-000083", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-12", "wait_s": 0.0}
+{"ts": "2026-11-16T10:12:50+03:00", "call_id": "c-000066", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-13", "talk_s": 139.9}
+{"ts": "2026-11-16T10:12:52+03:00", "call_id": "c-000076", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-10", "talk_s": 79.6}
+{"ts": "2026-11-16T10:13:06+03:00", "call_id": "c-000084", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:13:06+03:00", "call_id": "c-000084", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-03", "wait_s": 0.0}
+{"ts": "2026-11-16T10:13:08+03:00", "call_id": "c-000071", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-14", "talk_s": 130.9}
+{"ts": "2026-11-16T10:13:13+03:00", "call_id": "c-000064", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-15", "talk_s": 191.6}
+{"ts": "2026-11-16T10:13:15+03:00", "call_id": "c-000078", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-17", "talk_s": 65.5}
+{"ts": "2026-11-16T10:13:16+03:00", "call_id": "c-000032", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-19", "talk_s": 529.8}
+{"ts": "2026-11-16T10:13:18+03:00", "call_id": "c-000037", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-06", "talk_s": 481.0}
+{"ts": "2026-11-16T10:13:20+03:00", "call_id": "c-000074", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-16", "talk_s": 111.3}
+{"ts": "2026-11-16T10:13:22+03:00", "call_id": "c-000085", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:13:22+03:00", "call_id": "c-000085", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-13", "wait_s": 0.0}
+{"ts": "2026-11-16T10:13:34+03:00", "call_id": "c-000086", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:13:34+03:00", "call_id": "c-000086", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:13:35+03:00", "call_id": "c-000073", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-04", "talk_s": 127.4}
+{"ts": "2026-11-16T10:13:35+03:00", "call_id": "c-000087", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:13:35+03:00", "call_id": "c-000087", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:13:36+03:00", "call_id": "c-000021", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-01", "talk_s": 644.8}
+{"ts": "2026-11-16T10:13:47+03:00", "call_id": "c-000088", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:13:47+03:00", "call_id": "c-000088", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-15", "wait_s": 0.0}
+{"ts": "2026-11-16T10:13:53+03:00", "call_id": "c-000089", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:13:53+03:00", "call_id": "c-000089", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:13:57+03:00", "call_id": "c-000090", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:13:57+03:00", "call_id": "c-000090", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-19", "wait_s": 0.0}
+{"ts": "2026-11-16T10:14:03+03:00", "call_id": "c-000091", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:14:03+03:00", "call_id": "c-000091", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-06", "wait_s": 0.0}
+{"ts": "2026-11-16T10:14:04+03:00", "call_id": "c-000092", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:14:04+03:00", "call_id": "c-000092", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:14:12+03:00", "call_id": "c-000093", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:14:12+03:00", "call_id": "c-000093", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-04", "wait_s": 0.0}
+{"ts": "2026-11-16T10:14:16+03:00", "call_id": "c-000077", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-02", "talk_s": 160.3}
+{"ts": "2026-11-16T10:14:16+03:00", "call_id": "c-000080", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-07", "talk_s": 115.6}
+{"ts": "2026-11-16T10:14:18+03:00", "call_id": "c-000057", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-09", "talk_s": 326.0}
+{"ts": "2026-11-16T10:14:24+03:00", "call_id": "c-000094", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:14:24+03:00", "call_id": "c-000094", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-01", "wait_s": 0.0}
+{"ts": "2026-11-16T10:14:30+03:00", "call_id": "c-000095", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:14:30+03:00", "call_id": "c-000095", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:14:42+03:00", "call_id": "c-000075", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-20", "talk_s": 192.0}
+{"ts": "2026-11-16T10:14:47+03:00", "call_id": "c-000079", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-08", "talk_s": 151.1}
+{"ts": "2026-11-16T10:14:57+03:00", "call_id": "c-000086", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-10", "talk_s": 83.3}
+{"ts": "2026-11-16T10:15:05+03:00", "call_id": "c-000096", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:15:05+03:00", "call_id": "c-000096", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:15:06+03:00", "call_id": "c-000097", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:15:06+03:00", "call_id": "c-000097", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-09", "wait_s": 0.0}
+{"ts": "2026-11-16T10:15:12+03:00", "call_id": "c-000070", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-11", "talk_s": 256.6}
+{"ts": "2026-11-16T10:15:18+03:00", "call_id": "c-000098", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:15:18+03:00", "call_id": "c-000098", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:15:19+03:00", "call_id": "c-000099", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:15:19+03:00", "call_id": "c-000099", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:15:23+03:00", "call_id": "c-000100", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:15:23+03:00", "call_id": "c-000100", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:15:25+03:00", "call_id": "c-000093", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-04", "talk_s": 72.8}
+{"ts": "2026-11-16T10:15:40+03:00", "call_id": "c-000084", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-03", "talk_s": 154.5}
+{"ts": "2026-11-16T10:15:48+03:00", "call_id": "c-000089", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-17", "talk_s": 114.1}
+{"ts": "2026-11-16T10:15:49+03:00", "call_id": "c-000101", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:15:49+03:00", "call_id": "c-000101", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:15:54+03:00", "call_id": "c-000102", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:15:54+03:00", "call_id": "c-000102", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-04", "wait_s": 0.0}
+{"ts": "2026-11-16T10:15:57+03:00", "call_id": "c-000103", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:15:57+03:00", "call_id": "c-000103", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-03", "wait_s": 0.0}
+{"ts": "2026-11-16T10:16:19+03:00", "call_id": "c-000096", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-07", "talk_s": 73.8}
+{"ts": "2026-11-16T10:16:24+03:00", "call_id": "c-000104", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:16:24+03:00", "call_id": "c-000104", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:16:25+03:00", "call_id": "c-000090", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-19", "talk_s": 148.8}
+{"ts": "2026-11-16T10:16:29+03:00", "call_id": "c-000095", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-02", "talk_s": 118.9}
+{"ts": "2026-11-16T10:16:29+03:00", "call_id": "c-000105", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:16:29+03:00", "call_id": "c-000105", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:16:54+03:00", "call_id": "c-000081", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-05", "talk_s": 266.1}
+{"ts": "2026-11-16T10:16:54+03:00", "call_id": "c-000106", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:16:54+03:00", "call_id": "c-000106", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-19", "wait_s": 0.0}
+{"ts": "2026-11-16T10:16:55+03:00", "call_id": "c-000083", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-12", "talk_s": 246.0}
+{"ts": "2026-11-16T10:16:59+03:00", "call_id": "c-000094", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-01", "talk_s": 155.2}
+{"ts": "2026-11-16T10:17:07+03:00", "call_id": "c-000107", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:17:07+03:00", "call_id": "c-000107", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:17:07+03:00", "call_id": "c-000108", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:17:07+03:00", "call_id": "c-000108", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-05", "wait_s": 0.0}
+{"ts": "2026-11-16T10:17:09+03:00", "call_id": "c-000087", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-14", "talk_s": 213.8}
+{"ts": "2026-11-16T10:17:11+03:00", "call_id": "c-000109", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:17:11+03:00", "call_id": "c-000109", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-12", "wait_s": 0.0}
+{"ts": "2026-11-16T10:17:14+03:00", "call_id": "c-000110", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:17:14+03:00", "call_id": "c-000110", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-01", "wait_s": 0.0}
+{"ts": "2026-11-16T10:17:17+03:00", "call_id": "c-000099", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-08", "talk_s": 118.6}
+{"ts": "2026-11-16T10:17:17+03:00", "call_id": "c-000111", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:17:17+03:00", "call_id": "c-000111", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:17:18+03:00", "call_id": "c-000112", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:17:18+03:00", "call_id": "c-000112", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:17:26+03:00", "call_id": "c-000113", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:17:34+03:00", "call_id": "c-000091", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-06", "talk_s": 210.6}
+{"ts": "2026-11-16T10:17:34+03:00", "call_id": "c-000113", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-06", "wait_s": 7.6}
+{"ts": "2026-11-16T10:17:34+03:00", "call_id": "c-000114", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:17:35+03:00", "call_id": "c-000101", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-11", "talk_s": 106.5}
+{"ts": "2026-11-16T10:17:35+03:00", "call_id": "c-000114", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-11", "wait_s": 1.8}
+{"ts": "2026-11-16T10:17:36+03:00", "call_id": "c-000082", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-18", "talk_s": 287.0}
+{"ts": "2026-11-16T10:17:39+03:00", "call_id": "c-000092", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-16", "talk_s": 215.5}
+{"ts": "2026-11-16T10:17:47+03:00", "call_id": "c-000098", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-20", "talk_s": 148.2}
+{"ts": "2026-11-16T10:17:49+03:00", "call_id": "c-000097", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-09", "talk_s": 162.8}
+{"ts": "2026-11-16T10:17:51+03:00", "call_id": "c-000102", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-04", "talk_s": 117.0}
+{"ts": "2026-11-16T10:18:08+03:00", "call_id": "c-000115", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:18:08+03:00", "call_id": "c-000115", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-18", "wait_s": 0.0}
+{"ts": "2026-11-16T10:18:10+03:00", "call_id": "c-000116", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:18:10+03:00", "call_id": "c-000116", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:18:24+03:00", "call_id": "c-000109", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-12", "talk_s": 73.4}
+{"ts": "2026-11-16T10:18:41+03:00", "call_id": "c-000117", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:18:41+03:00", "call_id": "c-000117", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:18:41+03:00", "call_id": "c-000118", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:18:41+03:00", "call_id": "c-000118", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-09", "wait_s": 0.0}
+{"ts": "2026-11-16T10:18:48+03:00", "call_id": "c-000119", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:18:48+03:00", "call_id": "c-000119", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-04", "wait_s": 0.0}
+{"ts": "2026-11-16T10:18:52+03:00", "call_id": "c-000111", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-14", "talk_s": 95.0}
+{"ts": "2026-11-16T10:18:54+03:00", "call_id": "c-000110", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-01", "talk_s": 99.9}
+{"ts": "2026-11-16T10:18:56+03:00", "call_id": "c-000114", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-11", "talk_s": 80.6}
+{"ts": "2026-11-16T10:18:57+03:00", "call_id": "c-000104", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-17", "talk_s": 152.5}
+{"ts": "2026-11-16T10:19:02+03:00", "call_id": "c-000112", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-08", "talk_s": 104.7}
+{"ts": "2026-11-16T10:19:03+03:00", "call_id": "c-000120", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:19:03+03:00", "call_id": "c-000120", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-12", "wait_s": 0.0}
+{"ts": "2026-11-16T10:19:04+03:00", "call_id": "c-000121", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:19:04+03:00", "call_id": "c-000121", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:19:05+03:00", "call_id": "c-000122", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:19:05+03:00", "call_id": "c-000122", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-01", "wait_s": 0.0}
+{"ts": "2026-11-16T10:19:06+03:00", "call_id": "c-000100", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-10", "talk_s": 223.5}
+{"ts": "2026-11-16T10:19:14+03:00", "call_id": "c-000123", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:19:14+03:00", "call_id": "c-000123", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:19:25+03:00", "call_id": "c-000124", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:19:25+03:00", "call_id": "c-000124", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:19:31+03:00", "call_id": "c-000108", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-05", "talk_s": 143.9}
+{"ts": "2026-11-16T10:19:43+03:00", "call_id": "c-000113", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-06", "talk_s": 129.0}
+{"ts": "2026-11-16T10:19:57+03:00", "call_id": "c-000125", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:19:57+03:00", "call_id": "c-000125", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:20:01+03:00", "call_id": "c-000103", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-03", "talk_s": 243.5}
+{"ts": "2026-11-16T10:20:04+03:00", "call_id": "c-000106", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-19", "talk_s": 190.7}
+{"ts": "2026-11-16T10:20:08+03:00", "call_id": "c-000126", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:20:08+03:00", "call_id": "c-000126", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:20:10+03:00", "call_id": "c-000123", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-11", "talk_s": 56.1}
+{"ts": "2026-11-16T10:20:12+03:00", "call_id": "c-000107", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-02", "talk_s": 185.2}
+{"ts": "2026-11-16T10:20:14+03:00", "call_id": "c-000118", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-09", "talk_s": 93.4}
+{"ts": "2026-11-16T10:20:15+03:00", "call_id": "c-000116", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-16", "talk_s": 124.8}
+{"ts": "2026-11-16T10:20:20+03:00", "call_id": "c-000127", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:20:20+03:00", "call_id": "c-000127", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-05", "wait_s": 0.0}
+{"ts": "2026-11-16T10:20:22+03:00", "call_id": "c-000128", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:20:22+03:00", "call_id": "c-000128", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-06", "wait_s": 0.0}
+{"ts": "2026-11-16T10:20:24+03:00", "call_id": "c-000129", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:20:24+03:00", "call_id": "c-000129", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-03", "wait_s": 0.0}
+{"ts": "2026-11-16T10:20:26+03:00", "call_id": "c-000130", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:20:26+03:00", "call_id": "c-000130", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-19", "wait_s": 0.0}
+{"ts": "2026-11-16T10:20:29+03:00", "call_id": "c-000131", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:20:29+03:00", "call_id": "c-000131", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:20:50+03:00", "call_id": "c-000132", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:20:50+03:00", "call_id": "c-000132", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:20:52+03:00", "call_id": "c-000133", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:20:52+03:00", "call_id": "c-000133", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-09", "wait_s": 0.0}
+{"ts": "2026-11-16T10:20:53+03:00", "call_id": "c-000125", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-08", "talk_s": 56.4}
+{"ts": "2026-11-16T10:20:56+03:00", "call_id": "c-000134", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:20:56+03:00", "call_id": "c-000134", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:21:02+03:00", "call_id": "c-000117", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-20", "talk_s": 140.7}
+{"ts": "2026-11-16T10:21:09+03:00", "call_id": "c-000124", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-17", "talk_s": 104.6}
+{"ts": "2026-11-16T10:21:15+03:00", "call_id": "c-000122", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-01", "talk_s": 129.6}
+{"ts": "2026-11-16T10:21:20+03:00", "call_id": "c-000131", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-11", "talk_s": 51.1}
+{"ts": "2026-11-16T10:21:28+03:00", "call_id": "c-000135", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:21:28+03:00", "call_id": "c-000135", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:21:45+03:00", "call_id": "c-000136", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:21:45+03:00", "call_id": "c-000136", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:21:49+03:00", "call_id": "c-000130", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-19", "talk_s": 82.5}
+{"ts": "2026-11-16T10:21:49+03:00", "call_id": "c-000137", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:21:49+03:00", "call_id": "c-000137", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:21:50+03:00", "call_id": "c-000138", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:21:50+03:00", "call_id": "c-000138", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-01", "wait_s": 0.0}
+{"ts": "2026-11-16T10:22:01+03:00", "call_id": "c-000126", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-10", "talk_s": 112.8}
+{"ts": "2026-11-16T10:22:04+03:00", "call_id": "c-000139", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:22:04+03:00", "call_id": "c-000139", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:22:09+03:00", "call_id": "c-000120", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-12", "talk_s": 186.4}
+{"ts": "2026-11-16T10:22:14+03:00", "call_id": "c-000088", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-15", "talk_s": 507.9}
+{"ts": "2026-11-16T10:22:14+03:00", "call_id": "c-000121", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-14", "talk_s": 189.3}
+{"ts": "2026-11-16T10:22:16+03:00", "call_id": "c-000140", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:22:16+03:00", "call_id": "c-000140", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-19", "wait_s": 0.0}
+{"ts": "2026-11-16T10:22:20+03:00", "call_id": "c-000085", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-13", "talk_s": 538.1}
+{"ts": "2026-11-16T10:22:28+03:00", "call_id": "c-000105", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-07", "talk_s": 358.9}
+{"ts": "2026-11-16T10:22:28+03:00", "call_id": "c-000137", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-17", "talk_s": 38.7}
+{"ts": "2026-11-16T10:22:42+03:00", "call_id": "c-000134", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-16", "talk_s": 106.0}
+{"ts": "2026-11-16T10:22:45+03:00", "call_id": "c-000141", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:22:45+03:00", "call_id": "c-000141", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:22:47+03:00", "call_id": "c-000136", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-20", "talk_s": 62.3}
+{"ts": "2026-11-16T10:22:56+03:00", "call_id": "c-000133", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-09", "talk_s": 123.2}
+{"ts": "2026-11-16T10:23:02+03:00", "call_id": "c-000135", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-08", "talk_s": 94.1}
+{"ts": "2026-11-16T10:23:16+03:00", "call_id": "c-000142", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:23:16+03:00", "call_id": "c-000142", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-12", "wait_s": 0.0}
+{"ts": "2026-11-16T10:23:36+03:00", "call_id": "c-000119", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-04", "talk_s": 287.2}
+{"ts": "2026-11-16T10:23:42+03:00", "call_id": "c-000143", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:23:42+03:00", "call_id": "c-000143", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:23:57+03:00", "call_id": "c-000144", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:23:57+03:00", "call_id": "c-000144", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-15", "wait_s": 0.0}
+{"ts": "2026-11-16T10:24:08+03:00", "call_id": "c-000141", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-10", "talk_s": 83.3}
+{"ts": "2026-11-16T10:24:12+03:00", "call_id": "c-000145", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:24:12+03:00", "call_id": "c-000145", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-13", "wait_s": 0.0}
+{"ts": "2026-11-16T10:24:13+03:00", "call_id": "c-000128", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-06", "talk_s": 230.7}
+{"ts": "2026-11-16T10:24:13+03:00", "call_id": "c-000146", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:24:13+03:00", "call_id": "c-000146", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:24:14+03:00", "call_id": "c-000147", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:24:14+03:00", "call_id": "c-000147", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:24:19+03:00", "call_id": "c-000148", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:24:19+03:00", "call_id": "c-000148", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:24:27+03:00", "call_id": "c-000127", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-05", "talk_s": 247.2}
+{"ts": "2026-11-16T10:24:37+03:00", "call_id": "c-000149", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:24:37+03:00", "call_id": "c-000149", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:24:40+03:00", "call_id": "c-000150", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:24:40+03:00", "call_id": "c-000150", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-09", "wait_s": 0.0}
+{"ts": "2026-11-16T10:24:45+03:00", "call_id": "c-000151", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:24:45+03:00", "call_id": "c-000151", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:24:46+03:00", "call_id": "c-000115", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-18", "talk_s": 397.8}
+{"ts": "2026-11-16T10:24:55+03:00", "call_id": "c-000152", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:24:55+03:00", "call_id": "c-000152", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-04", "wait_s": 0.0}
+{"ts": "2026-11-16T10:25:01+03:00", "call_id": "c-000139", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-11", "talk_s": 177.0}
+{"ts": "2026-11-16T10:25:14+03:00", "call_id": "c-000153", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:25:14+03:00", "call_id": "c-000153", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:25:16+03:00", "call_id": "c-000154", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:25:16+03:00", "call_id": "c-000154", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-06", "wait_s": 0.0}
+{"ts": "2026-11-16T10:25:20+03:00", "call_id": "c-000151", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-08", "talk_s": 35.5}
+{"ts": "2026-11-16T10:25:26+03:00", "call_id": "c-000142", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-12", "talk_s": 130.4}
+{"ts": "2026-11-16T10:25:36+03:00", "call_id": "c-000155", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:25:36+03:00", "call_id": "c-000155", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-05", "wait_s": 0.0}
+{"ts": "2026-11-16T10:25:42+03:00", "call_id": "c-000132", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-02", "talk_s": 291.6}
+{"ts": "2026-11-16T10:25:46+03:00", "call_id": "c-000156", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:25:46+03:00", "call_id": "c-000156", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-18", "wait_s": 0.0}
+{"ts": "2026-11-16T10:25:49+03:00", "call_id": "c-000144", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-15", "talk_s": 112.4}
+{"ts": "2026-11-16T10:25:49+03:00", "call_id": "c-000157", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:25:49+03:00", "call_id": "c-000157", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:25:51+03:00", "call_id": "c-000158", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:25:51+03:00", "call_id": "c-000158", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:25:51+03:00", "call_id": "c-000159", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:25:51+03:00", "call_id": "c-000159", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-12", "wait_s": 0.0}
+{"ts": "2026-11-16T10:25:52+03:00", "call_id": "c-000160", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:25:52+03:00", "call_id": "c-000160", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:25:56+03:00", "call_id": "c-000161", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:25:56+03:00", "call_id": "c-000161", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-15", "wait_s": 0.0}
+{"ts": "2026-11-16T10:26:01+03:00", "call_id": "c-000162", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:26:08+03:00", "call_id": "c-000146", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-07", "talk_s": 115.4}
+{"ts": "2026-11-16T10:26:08+03:00", "call_id": "c-000162", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-07", "wait_s": 6.9}
+{"ts": "2026-11-16T10:26:09+03:00", "call_id": "c-000149", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-20", "talk_s": 91.3}
+{"ts": "2026-11-16T10:26:14+03:00", "call_id": "c-000163", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:26:14+03:00", "call_id": "c-000163", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:26:19+03:00", "call_id": "c-000138", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-01", "talk_s": 269.1}
+{"ts": "2026-11-16T10:26:31+03:00", "call_id": "c-000155", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-05", "talk_s": 55.0}
+{"ts": "2026-11-16T10:26:31+03:00", "call_id": "c-000164", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:26:31+03:00", "call_id": "c-000164", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-01", "wait_s": 0.0}
+{"ts": "2026-11-16T10:26:32+03:00", "call_id": "c-000165", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:26:32+03:00", "call_id": "c-000165", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-05", "wait_s": 0.0}
+{"ts": "2026-11-16T10:26:34+03:00", "call_id": "c-000147", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-17", "talk_s": 140.0}
+{"ts": "2026-11-16T10:26:39+03:00", "call_id": "c-000166", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:26:39+03:00", "call_id": "c-000166", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:26:40+03:00", "call_id": "c-000167", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:26:40+03:00", "call_id": "c-000168", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:26:43+03:00", "call_id": "c-000129", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-03", "talk_s": 378.2}
+{"ts": "2026-11-16T10:26:43+03:00", "call_id": "c-000167", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-03", "wait_s": 2.9}
+{"ts": "2026-11-16T10:26:58+03:00", "call_id": "c-000169", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:27:06+03:00", "call_id": "c-000152", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-04", "talk_s": 130.2}
+{"ts": "2026-11-16T10:27:06+03:00", "call_id": "c-000168", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-04", "wait_s": 25.3}
+{"ts": "2026-11-16T10:27:12+03:00", "call_id": "c-000153", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-10", "talk_s": 118.1}
+{"ts": "2026-11-16T10:27:12+03:00", "call_id": "c-000169", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-10", "wait_s": 14.1}
+{"ts": "2026-11-16T10:27:15+03:00", "call_id": "c-000157", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-11", "talk_s": 86.5}
+{"ts": "2026-11-16T10:27:16+03:00", "call_id": "c-000170", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:27:16+03:00", "call_id": "c-000170", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:27:20+03:00", "call_id": "c-000156", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-18", "talk_s": 94.6}
+{"ts": "2026-11-16T10:27:21+03:00", "call_id": "c-000148", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-16", "talk_s": 182.3}
+{"ts": "2026-11-16T10:27:24+03:00", "call_id": "c-000171", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:27:24+03:00", "call_id": "c-000171", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-18", "wait_s": 0.0}
+{"ts": "2026-11-16T10:27:29+03:00", "call_id": "c-000150", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-09", "talk_s": 169.5}
+{"ts": "2026-11-16T10:27:44+03:00", "call_id": "c-000145", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-13", "talk_s": 212.5}
+{"ts": "2026-11-16T10:27:46+03:00", "call_id": "c-000172", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:27:46+03:00", "call_id": "c-000172", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:27:56+03:00", "call_id": "c-000173", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:27:56+03:00", "call_id": "c-000173", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-09", "wait_s": 0.0}
+{"ts": "2026-11-16T10:28:04+03:00", "call_id": "c-000160", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-02", "talk_s": 132.1}
+{"ts": "2026-11-16T10:28:04+03:00", "call_id": "c-000174", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:28:04+03:00", "call_id": "c-000174", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-13", "wait_s": 0.0}
+{"ts": "2026-11-16T10:28:05+03:00", "call_id": "c-000175", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:28:05+03:00", "call_id": "c-000175", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:28:14+03:00", "call_id": "c-000162", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-07", "talk_s": 126.3}
+{"ts": "2026-11-16T10:28:20+03:00", "call_id": "c-000176", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:28:20+03:00", "call_id": "c-000176", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:28:21+03:00", "call_id": "c-000177", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:28:22+03:00", "call_id": "c-000171", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-18", "talk_s": 58.4}
+{"ts": "2026-11-16T10:28:22+03:00", "call_id": "c-000177", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-18", "wait_s": 1.0}
+{"ts": "2026-11-16T10:28:22+03:00", "call_id": "c-000178", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:28:29+03:00", "call_id": "c-000178", "event": "abandoned", "node": "pbx-02", "queue": "billing", "wait_s": 7.7}
+{"ts": "2026-11-16T10:28:35+03:00", "call_id": "c-000179", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:28:40+03:00", "call_id": "c-000180", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:28:42+03:00", "call_id": "c-000181", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:28:43+03:00", "call_id": "c-000161", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-15", "talk_s": 167.2}
+{"ts": "2026-11-16T10:28:43+03:00", "call_id": "c-000179", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-15", "wait_s": 8.3}
+{"ts": "2026-11-16T10:28:43+03:00", "call_id": "c-000182", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:28:45+03:00", "call_id": "c-000159", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-12", "talk_s": 173.5}
+{"ts": "2026-11-16T10:28:45+03:00", "call_id": "c-000169", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-10", "talk_s": 93.0}
+{"ts": "2026-11-16T10:28:45+03:00", "call_id": "c-000180", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-12", "wait_s": 5.2}
+{"ts": "2026-11-16T10:28:45+03:00", "call_id": "c-000181", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-10", "wait_s": 3.2}
+{"ts": "2026-11-16T10:28:49+03:00", "call_id": "c-000170", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-11", "talk_s": 92.7}
+{"ts": "2026-11-16T10:28:49+03:00", "call_id": "c-000182", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-11", "wait_s": 5.8}
+{"ts": "2026-11-16T10:28:50+03:00", "call_id": "c-000183", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:28:52+03:00", "call_id": "c-000175", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-02", "talk_s": 47.5}
+{"ts": "2026-11-16T10:28:52+03:00", "call_id": "c-000183", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-02", "wait_s": 1.7}
+{"ts": "2026-11-16T10:28:54+03:00", "call_id": "c-000184", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:28:55+03:00", "call_id": "c-000164", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-01", "talk_s": 143.3}
+{"ts": "2026-11-16T10:28:55+03:00", "call_id": "c-000184", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-01", "wait_s": 0.5}
+{"ts": "2026-11-16T10:28:56+03:00", "call_id": "c-000185", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:29:04+03:00", "call_id": "c-000186", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:29:07+03:00", "call_id": "c-000185", "event": "abandoned", "node": "pbx-01", "queue": "billing", "wait_s": 11.0}
+{"ts": "2026-11-16T10:29:12+03:00", "call_id": "c-000187", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:29:22+03:00", "call_id": "c-000187", "event": "abandoned", "node": "pbx-01", "queue": "tech", "wait_s": 9.9}
+{"ts": "2026-11-16T10:29:35+03:00", "call_id": "c-000165", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-05", "talk_s": 183.6}
+{"ts": "2026-11-16T10:29:35+03:00", "call_id": "c-000186", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-05", "wait_s": 31.6}
+{"ts": "2026-11-16T10:29:42+03:00", "call_id": "c-000173", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-09", "talk_s": 106.6}
+{"ts": "2026-11-16T10:29:43+03:00", "call_id": "c-000179", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-15", "talk_s": 59.6}
+{"ts": "2026-11-16T10:30:00+03:00", "call_id": "c-000166", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-17", "talk_s": 201.4}
+{"ts": "2026-11-16T10:30:02+03:00", "call_id": "c-000188", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:30:02+03:00", "call_id": "c-000188", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-09", "wait_s": 0.0}
+{"ts": "2026-11-16T10:30:05+03:00", "call_id": "c-000181", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-10", "talk_s": 80.1}
+{"ts": "2026-11-16T10:30:20+03:00", "call_id": "c-000154", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-06", "talk_s": 304.4}
+{"ts": "2026-11-16T10:30:21+03:00", "call_id": "c-000140", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-19", "talk_s": 485.0}
+{"ts": "2026-11-16T10:30:21+03:00", "call_id": "c-000174", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-13", "talk_s": 136.4}
+{"ts": "2026-11-16T10:30:24+03:00", "call_id": "c-000183", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-02", "talk_s": 91.7}
+{"ts": "2026-11-16T10:30:35+03:00", "call_id": "c-000177", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-18", "talk_s": 133.1}
+{"ts": "2026-11-16T10:30:45+03:00", "call_id": "c-000158", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-08", "talk_s": 294.6}
+{"ts": "2026-11-16T10:30:46+03:00", "call_id": "c-000176", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-07", "talk_s": 145.8}
+{"ts": "2026-11-16T10:30:48+03:00", "call_id": "c-000189", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:30:48+03:00", "call_id": "c-000189", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-15", "wait_s": 0.0}
+{"ts": "2026-11-16T10:30:50+03:00", "call_id": "c-000190", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:30:50+03:00", "call_id": "c-000190", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:31:01+03:00", "call_id": "c-000191", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:31:01+03:00", "call_id": "c-000191", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:31:01+03:00", "call_id": "c-000192", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:31:01+03:00", "call_id": "c-000192", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-06", "wait_s": 0.0}
+{"ts": "2026-11-16T10:31:08+03:00", "call_id": "c-000193", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:31:08+03:00", "call_id": "c-000193", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-13", "wait_s": 0.0}
+{"ts": "2026-11-16T10:31:08+03:00", "call_id": "c-000194", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:31:08+03:00", "call_id": "c-000194", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-19", "wait_s": 0.0}
+{"ts": "2026-11-16T10:31:11+03:00", "call_id": "c-000195", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:31:11+03:00", "call_id": "c-000195", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:31:17+03:00", "call_id": "c-000196", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:31:17+03:00", "call_id": "c-000196", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-18", "wait_s": 0.0}
+{"ts": "2026-11-16T10:31:18+03:00", "call_id": "c-000197", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:31:18+03:00", "call_id": "c-000197", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:31:21+03:00", "call_id": "c-000198", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:31:21+03:00", "call_id": "c-000198", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:31:22+03:00", "call_id": "c-000163", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-20", "talk_s": 308.1}
+{"ts": "2026-11-16T10:31:30+03:00", "call_id": "c-000172", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-16", "talk_s": 223.1}
+{"ts": "2026-11-16T10:31:31+03:00", "call_id": "c-000199", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:31:31+03:00", "call_id": "c-000199", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:31:55+03:00", "call_id": "c-000200", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:31:55+03:00", "call_id": "c-000200", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:31:55+03:00", "call_id": "c-000201", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:31:57+03:00", "call_id": "c-000201", "event": "abandoned", "node": "pbx-01", "queue": "billing", "wait_s": 1.1}
+{"ts": "2026-11-16T10:32:03+03:00", "call_id": "c-000202", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:32:10+03:00", "call_id": "c-000203", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:32:14+03:00", "call_id": "c-000204", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:32:14+03:00", "call_id": "c-000205", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:32:15+03:00", "call_id": "c-000193", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-13", "talk_s": 66.9}
+{"ts": "2026-11-16T10:32:15+03:00", "call_id": "c-000202", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-13", "wait_s": 11.3}
+{"ts": "2026-11-16T10:32:17+03:00", "call_id": "c-000195", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-02", "talk_s": 66.9}
+{"ts": "2026-11-16T10:32:17+03:00", "call_id": "c-000203", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-02", "wait_s": 7.0}
+{"ts": "2026-11-16T10:32:20+03:00", "call_id": "c-000206", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:32:23+03:00", "call_id": "c-000207", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:32:28+03:00", "call_id": "c-000194", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-19", "talk_s": 80.1}
+{"ts": "2026-11-16T10:32:28+03:00", "call_id": "c-000204", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-19", "wait_s": 14.0}
+{"ts": "2026-11-16T10:32:29+03:00", "call_id": "c-000182", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-11", "talk_s": 219.7}
+{"ts": "2026-11-16T10:32:29+03:00", "call_id": "c-000205", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-11", "wait_s": 14.7}
+{"ts": "2026-11-16T10:32:30+03:00", "call_id": "c-000206", "event": "abandoned", "node": "pbx-01", "queue": "general", "wait_s": 10.0}
+{"ts": "2026-11-16T10:32:37+03:00", "call_id": "c-000208", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:32:45+03:00", "call_id": "c-000209", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:32:55+03:00", "call_id": "c-000210", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:33:00+03:00", "call_id": "c-000207", "event": "abandoned", "node": "pbx-01", "queue": "general", "wait_s": 36.8}
+{"ts": "2026-11-16T10:33:07+03:00", "call_id": "c-000196", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-18", "talk_s": 110.2}
+{"ts": "2026-11-16T10:33:07+03:00", "call_id": "c-000208", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-18", "wait_s": 30.6}
+{"ts": "2026-11-16T10:33:10+03:00", "call_id": "c-000167", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-03", "talk_s": 387.3}
+{"ts": "2026-11-16T10:33:10+03:00", "call_id": "c-000209", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-03", "wait_s": 25.3}
+{"ts": "2026-11-16T10:33:16+03:00", "call_id": "c-000211", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:33:17+03:00", "call_id": "c-000210", "event": "abandoned", "node": "pbx-02", "queue": "tech", "wait_s": 22.0}
+{"ts": "2026-11-16T10:33:23+03:00", "call_id": "c-000202", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-13", "talk_s": 68.3}
+{"ts": "2026-11-16T10:33:23+03:00", "call_id": "c-000211", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-13", "wait_s": 6.8}
+{"ts": "2026-11-16T10:33:43+03:00", "call_id": "c-000143", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-14", "talk_s": 600.6}
+{"ts": "2026-11-16T10:33:45+03:00", "call_id": "c-000212", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:33:45+03:00", "call_id": "c-000212", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:33:48+03:00", "call_id": "c-000213", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:33:50+03:00", "call_id": "c-000188", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-09", "talk_s": 228.1}
+{"ts": "2026-11-16T10:33:50+03:00", "call_id": "c-000203", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-02", "talk_s": 92.6}
+{"ts": "2026-11-16T10:33:50+03:00", "call_id": "c-000213", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-09", "wait_s": 2.1}
+{"ts": "2026-11-16T10:34:06+03:00", "call_id": "c-000192", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-06", "talk_s": 185.6}
+{"ts": "2026-11-16T10:34:07+03:00", "call_id": "c-000198", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-07", "talk_s": 166.0}
+{"ts": "2026-11-16T10:34:07+03:00", "call_id": "c-000200", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-16", "talk_s": 132.4}
+{"ts": "2026-11-16T10:34:13+03:00", "call_id": "c-000191", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-10", "talk_s": 192.1}
+{"ts": "2026-11-16T10:34:15+03:00", "call_id": "c-000211", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-13", "talk_s": 52.1}
+{"ts": "2026-11-16T10:34:27+03:00", "call_id": "c-000214", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:34:27+03:00", "call_id": "c-000214", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:34:32+03:00", "call_id": "c-000215", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:34:32+03:00", "call_id": "c-000215", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-06", "wait_s": 0.0}
+{"ts": "2026-11-16T10:34:35+03:00", "call_id": "c-000168", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-04", "talk_s": 449.8}
+{"ts": "2026-11-16T10:34:40+03:00", "call_id": "c-000205", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-11", "talk_s": 130.9}
+{"ts": "2026-11-16T10:34:42+03:00", "call_id": "c-000216", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:34:42+03:00", "call_id": "c-000216", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:34:42+03:00", "call_id": "c-000217", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:34:42+03:00", "call_id": "c-000217", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:34:44+03:00", "call_id": "c-000190", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-17", "talk_s": 233.7}
+{"ts": "2026-11-16T10:34:53+03:00", "call_id": "c-000189", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-15", "talk_s": 245.0}
+{"ts": "2026-11-16T10:34:56+03:00", "call_id": "c-000218", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:34:56+03:00", "call_id": "c-000218", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:34:58+03:00", "call_id": "c-000199", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-20", "talk_s": 207.0}
+{"ts": "2026-11-16T10:35:13+03:00", "call_id": "c-000219", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:35:13+03:00", "call_id": "c-000219", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-13", "wait_s": 0.0}
+{"ts": "2026-11-16T10:35:13+03:00", "call_id": "c-000220", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:35:13+03:00", "call_id": "c-000220", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-04", "wait_s": 0.0}
+{"ts": "2026-11-16T10:35:22+03:00", "call_id": "c-000197", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-08", "talk_s": 244.3}
+{"ts": "2026-11-16T10:35:23+03:00", "call_id": "c-000221", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:35:23+03:00", "call_id": "c-000221", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:35:29+03:00", "call_id": "c-000222", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:35:29+03:00", "call_id": "c-000222", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:35:32+03:00", "call_id": "c-000186", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-05", "talk_s": 356.4}
+{"ts": "2026-11-16T10:35:33+03:00", "call_id": "c-000223", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:35:33+03:00", "call_id": "c-000223", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-15", "wait_s": 0.0}
+{"ts": "2026-11-16T10:35:43+03:00", "call_id": "c-000224", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:35:43+03:00", "call_id": "c-000224", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:35:45+03:00", "call_id": "c-000209", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-03", "talk_s": 155.3}
+{"ts": "2026-11-16T10:35:47+03:00", "call_id": "c-000225", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:35:47+03:00", "call_id": "c-000225", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:36:05+03:00", "call_id": "c-000218", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-10", "talk_s": 69.6}
+{"ts": "2026-11-16T10:36:25+03:00", "call_id": "c-000226", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:36:25+03:00", "call_id": "c-000226", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-05", "wait_s": 0.0}
+{"ts": "2026-11-16T10:36:27+03:00", "call_id": "c-000227", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:36:27+03:00", "call_id": "c-000227", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-03", "wait_s": 0.0}
+{"ts": "2026-11-16T10:36:28+03:00", "call_id": "c-000225", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-08", "talk_s": 41.4}
+{"ts": "2026-11-16T10:36:29+03:00", "call_id": "c-000215", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-06", "talk_s": 117.0}
+{"ts": "2026-11-16T10:36:30+03:00", "call_id": "c-000208", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-18", "talk_s": 202.3}
+{"ts": "2026-11-16T10:36:37+03:00", "call_id": "c-000222", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-17", "talk_s": 68.4}
+{"ts": "2026-11-16T10:36:47+03:00", "call_id": "c-000216", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-07", "talk_s": 124.8}
+{"ts": "2026-11-16T10:36:56+03:00", "call_id": "c-000228", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:36:56+03:00", "call_id": "c-000228", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:36:57+03:00", "call_id": "c-000229", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:36:57+03:00", "call_id": "c-000229", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:36:59+03:00", "call_id": "c-000221", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-11", "talk_s": 96.3}
+{"ts": "2026-11-16T10:37:00+03:00", "call_id": "c-000219", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-13", "talk_s": 106.9}
+{"ts": "2026-11-16T10:37:13+03:00", "call_id": "c-000230", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:37:13+03:00", "call_id": "c-000230", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-06", "wait_s": 0.0}
+{"ts": "2026-11-16T10:37:35+03:00", "call_id": "c-000231", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:37:35+03:00", "call_id": "c-000231", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-18", "wait_s": 0.0}
+{"ts": "2026-11-16T10:37:36+03:00", "call_id": "c-000224", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-20", "talk_s": 112.7}
+{"ts": "2026-11-16T10:37:52+03:00", "call_id": "c-000180", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-12", "talk_s": 546.8}
+{"ts": "2026-11-16T10:37:56+03:00", "call_id": "c-000232", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:37:56+03:00", "call_id": "c-000232", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:38:07+03:00", "call_id": "c-000223", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-15", "talk_s": 154.3}
+{"ts": "2026-11-16T10:38:10+03:00", "call_id": "c-000233", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:38:10+03:00", "call_id": "c-000233", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:38:14+03:00", "call_id": "c-000212", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-14", "talk_s": 269.3}
+{"ts": "2026-11-16T10:38:22+03:00", "call_id": "c-000213", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-09", "talk_s": 272.0}
+{"ts": "2026-11-16T10:38:29+03:00", "call_id": "c-000234", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:38:29+03:00", "call_id": "c-000234", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:38:39+03:00", "call_id": "c-000217", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-16", "talk_s": 236.9}
+{"ts": "2026-11-16T10:38:44+03:00", "call_id": "c-000235", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:38:44+03:00", "call_id": "c-000235", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-13", "wait_s": 0.0}
+{"ts": "2026-11-16T10:38:46+03:00", "call_id": "c-000236", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:38:46+03:00", "call_id": "c-000236", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:38:48+03:00", "call_id": "c-000237", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:38:48+03:00", "call_id": "c-000237", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-12", "wait_s": 0.0}
+{"ts": "2026-11-16T10:38:49+03:00", "call_id": "c-000226", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-05", "talk_s": 144.0}
+{"ts": "2026-11-16T10:38:50+03:00", "call_id": "c-000238", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:38:50+03:00", "call_id": "c-000238", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-15", "wait_s": 0.0}
+{"ts": "2026-11-16T10:39:20+03:00", "call_id": "c-000230", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-06", "talk_s": 127.1}
+{"ts": "2026-11-16T10:39:26+03:00", "call_id": "c-000204", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-19", "talk_s": 418.4}
+{"ts": "2026-11-16T10:39:31+03:00", "call_id": "c-000239", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:39:31+03:00", "call_id": "c-000239", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:39:41+03:00", "call_id": "c-000240", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:39:41+03:00", "call_id": "c-000240", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-09", "wait_s": 0.0}
+{"ts": "2026-11-16T10:39:46+03:00", "call_id": "c-000241", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:39:46+03:00", "call_id": "c-000241", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:39:51+03:00", "call_id": "c-000234", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-11", "talk_s": 82.0}
+{"ts": "2026-11-16T10:39:53+03:00", "call_id": "c-000242", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:39:53+03:00", "call_id": "c-000242", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-05", "wait_s": 0.0}
+{"ts": "2026-11-16T10:40:05+03:00", "call_id": "c-000231", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-18", "talk_s": 150.6}
+{"ts": "2026-11-16T10:40:07+03:00", "call_id": "c-000238", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-15", "talk_s": 77.3}
+{"ts": "2026-11-16T10:40:12+03:00", "call_id": "c-000233", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-07", "talk_s": 121.7}
+{"ts": "2026-11-16T10:40:16+03:00", "call_id": "c-000243", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:40:16+03:00", "call_id": "c-000243", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-06", "wait_s": 0.0}
+{"ts": "2026-11-16T10:40:19+03:00", "call_id": "c-000244", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:40:19+03:00", "call_id": "c-000244", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-19", "wait_s": 0.0}
+{"ts": "2026-11-16T10:40:26+03:00", "call_id": "c-000227", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-03", "talk_s": 238.6}
+{"ts": "2026-11-16T10:40:31+03:00", "call_id": "c-000235", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-13", "talk_s": 107.0}
+{"ts": "2026-11-16T10:40:32+03:00", "call_id": "c-000237", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-12", "talk_s": 103.5}
+{"ts": "2026-11-16T10:40:38+03:00", "call_id": "c-000245", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:40:38+03:00", "call_id": "c-000245", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:40:42+03:00", "call_id": "c-000228", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-10", "talk_s": 226.4}
+{"ts": "2026-11-16T10:40:44+03:00", "call_id": "c-000220", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-04", "talk_s": 331.1}
+{"ts": "2026-11-16T10:40:48+03:00", "call_id": "c-000232", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-17", "talk_s": 171.6}
+{"ts": "2026-11-16T10:40:48+03:00", "call_id": "c-000246", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:40:48+03:00", "call_id": "c-000246", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-18", "wait_s": 0.0}
+{"ts": "2026-11-16T10:40:58+03:00", "call_id": "c-000247", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:40:58+03:00", "call_id": "c-000247", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-15", "wait_s": 0.0}
+{"ts": "2026-11-16T10:41:03+03:00", "call_id": "c-000248", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:41:03+03:00", "call_id": "c-000248", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:41:18+03:00", "call_id": "c-000249", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:41:18+03:00", "call_id": "c-000249", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-03", "wait_s": 0.0}
+{"ts": "2026-11-16T10:41:34+03:00", "call_id": "c-000250", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:41:34+03:00", "call_id": "c-000250", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-13", "wait_s": 0.0}
+{"ts": "2026-11-16T10:41:36+03:00", "call_id": "c-000242", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-05", "talk_s": 103.0}
+{"ts": "2026-11-16T10:41:41+03:00", "call_id": "c-000251", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:41:41+03:00", "call_id": "c-000251", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-12", "wait_s": 0.0}
+{"ts": "2026-11-16T10:41:49+03:00", "call_id": "c-000239", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-14", "talk_s": 138.3}
+{"ts": "2026-11-16T10:41:49+03:00", "call_id": "c-000252", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:41:49+03:00", "call_id": "c-000252", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:41:54+03:00", "call_id": "c-000253", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:41:54+03:00", "call_id": "c-000253", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-04", "wait_s": 0.0}
+{"ts": "2026-11-16T10:41:54+03:00", "call_id": "c-000254", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:41:54+03:00", "call_id": "c-000254", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:41:55+03:00", "call_id": "c-000240", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-09", "talk_s": 133.5}
+{"ts": "2026-11-16T10:42:00+03:00", "call_id": "c-000255", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:42:00+03:00", "call_id": "c-000255", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-05", "wait_s": 0.0}
+{"ts": "2026-11-16T10:42:02+03:00", "call_id": "c-000248", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-07", "talk_s": 58.5}
+{"ts": "2026-11-16T10:42:13+03:00", "call_id": "c-000256", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:42:13+03:00", "call_id": "c-000256", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:42:17+03:00", "call_id": "c-000241", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-16", "talk_s": 150.6}
+{"ts": "2026-11-16T10:42:18+03:00", "call_id": "c-000257", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:42:18+03:00", "call_id": "c-000257", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-09", "wait_s": 0.0}
+{"ts": "2026-11-16T10:42:28+03:00", "call_id": "c-000258", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:42:28+03:00", "call_id": "c-000258", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:42:31+03:00", "call_id": "c-000250", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-13", "talk_s": 57.3}
+{"ts": "2026-11-16T10:42:45+03:00", "call_id": "c-000259", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:42:45+03:00", "call_id": "c-000259", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:42:47+03:00", "call_id": "c-000252", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-10", "talk_s": 58.4}
+{"ts": "2026-11-16T10:42:47+03:00", "call_id": "c-000260", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:42:47+03:00", "call_id": "c-000260", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-13", "wait_s": 0.0}
+{"ts": "2026-11-16T10:42:48+03:00", "call_id": "c-000256", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-14", "talk_s": 35.0}
+{"ts": "2026-11-16T10:42:51+03:00", "call_id": "c-000261", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:42:51+03:00", "call_id": "c-000261", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:42:54+03:00", "call_id": "c-000262", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:42:54+03:00", "call_id": "c-000262", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:42:58+03:00", "call_id": "c-000245", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-11", "talk_s": 140.3}
+{"ts": "2026-11-16T10:42:58+03:00", "call_id": "c-000254", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-17", "talk_s": 63.5}
+{"ts": "2026-11-16T10:43:05+03:00", "call_id": "c-000263", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:43:05+03:00", "call_id": "c-000263", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:43:11+03:00", "call_id": "c-000247", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-15", "talk_s": 133.1}
+{"ts": "2026-11-16T10:43:23+03:00", "call_id": "c-000264", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:43:23+03:00", "call_id": "c-000264", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:43:24+03:00", "call_id": "c-000265", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:43:24+03:00", "call_id": "c-000265", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-15", "wait_s": 0.0}
+{"ts": "2026-11-16T10:43:25+03:00", "call_id": "c-000266", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:43:36+03:00", "call_id": "c-000184", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-01", "talk_s": 881.2}
+{"ts": "2026-11-16T10:43:36+03:00", "call_id": "c-000266", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-01", "wait_s": 10.5}
+{"ts": "2026-11-16T10:43:37+03:00", "call_id": "c-000229", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-08", "talk_s": 400.0}
+{"ts": "2026-11-16T10:43:37+03:00", "call_id": "c-000267", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:43:37+03:00", "call_id": "c-000267", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-08", "wait_s": 0.7}
+{"ts": "2026-11-16T10:43:48+03:00", "call_id": "c-000268", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:43:50+03:00", "call_id": "c-000255", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-05", "talk_s": 110.1}
+{"ts": "2026-11-16T10:43:50+03:00", "call_id": "c-000268", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-05", "wait_s": 1.4}
+{"ts": "2026-11-16T10:43:56+03:00", "call_id": "c-000269", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:43:57+03:00", "call_id": "c-000249", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-03", "talk_s": 158.6}
+{"ts": "2026-11-16T10:43:57+03:00", "call_id": "c-000269", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-03", "wait_s": 0.4}
+{"ts": "2026-11-16T10:43:57+03:00", "call_id": "c-000270", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:44:05+03:00", "call_id": "c-000271", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:44:05+03:00", "call_id": "c-000271", "event": "abandoned", "node": "pbx-01", "queue": "tech", "wait_s": 0.6}
+{"ts": "2026-11-16T10:44:07+03:00", "call_id": "c-000258", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-07", "talk_s": 98.9}
+{"ts": "2026-11-16T10:44:07+03:00", "call_id": "c-000270", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-07", "wait_s": 10.2}
+{"ts": "2026-11-16T10:44:11+03:00", "call_id": "c-000243", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-06", "talk_s": 234.1}
+{"ts": "2026-11-16T10:44:19+03:00", "call_id": "c-000259", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-16", "talk_s": 94.1}
+{"ts": "2026-11-16T10:44:23+03:00", "call_id": "c-000272", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:44:23+03:00", "call_id": "c-000272", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-06", "wait_s": 0.0}
+{"ts": "2026-11-16T10:44:28+03:00", "call_id": "c-000273", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:44:28+03:00", "call_id": "c-000273", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:44:38+03:00", "call_id": "c-000274", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:44:53+03:00", "call_id": "c-000214", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-02", "talk_s": 626.8}
+{"ts": "2026-11-16T10:44:53+03:00", "call_id": "c-000274", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-02", "wait_s": 15.3}
+{"ts": "2026-11-16T10:44:57+03:00", "call_id": "c-000262", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-14", "talk_s": 122.7}
+{"ts": "2026-11-16T10:45:01+03:00", "call_id": "c-000275", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:45:01+03:00", "call_id": "c-000275", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:45:09+03:00", "call_id": "c-000269", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-03", "talk_s": 72.3}
+{"ts": "2026-11-16T10:45:13+03:00", "call_id": "c-000273", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-16", "talk_s": 45.1}
+{"ts": "2026-11-16T10:45:17+03:00", "call_id": "c-000268", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-05", "talk_s": 87.7}
+{"ts": "2026-11-16T10:45:21+03:00", "call_id": "c-000276", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:45:21+03:00", "call_id": "c-000276", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-03", "wait_s": 0.0}
+{"ts": "2026-11-16T10:45:23+03:00", "call_id": "c-000277", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:45:23+03:00", "call_id": "c-000277", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:45:26+03:00", "call_id": "c-000278", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:45:26+03:00", "call_id": "c-000278", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-05", "wait_s": 0.0}
+{"ts": "2026-11-16T10:45:33+03:00", "call_id": "c-000279", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:45:37+03:00", "call_id": "c-000280", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:45:38+03:00", "call_id": "c-000281", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:45:41+03:00", "call_id": "c-000282", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:46:00+03:00", "call_id": "c-000282", "event": "abandoned", "node": "pbx-02", "queue": "general", "wait_s": 19.0}
+{"ts": "2026-11-16T10:46:07+03:00", "call_id": "c-000283", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:46:17+03:00", "call_id": "c-000284", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:46:18+03:00", "call_id": "c-000261", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-10", "talk_s": 206.6}
+{"ts": "2026-11-16T10:46:18+03:00", "call_id": "c-000279", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-10", "wait_s": 44.5}
+{"ts": "2026-11-16T10:46:28+03:00", "call_id": "c-000285", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:46:28+03:00", "call_id": "c-000286", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:46:29+03:00", "call_id": "c-000264", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-11", "talk_s": 186.2}
+{"ts": "2026-11-16T10:46:29+03:00", "call_id": "c-000280", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-11", "wait_s": 51.8}
+{"ts": "2026-11-16T10:46:35+03:00", "call_id": "c-000270", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-07", "talk_s": 147.7}
+{"ts": "2026-11-16T10:46:35+03:00", "call_id": "c-000281", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-07", "wait_s": 57.2}
+{"ts": "2026-11-16T10:46:36+03:00", "call_id": "c-000263", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-17", "talk_s": 211.3}
+{"ts": "2026-11-16T10:46:36+03:00", "call_id": "c-000283", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-17", "wait_s": 29.6}
+{"ts": "2026-11-16T10:46:44+03:00", "call_id": "c-000244", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-19", "talk_s": 385.1}
+{"ts": "2026-11-16T10:46:44+03:00", "call_id": "c-000284", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-19", "wait_s": 27.6}
+{"ts": "2026-11-16T10:46:45+03:00", "call_id": "c-000287", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:46:51+03:00", "call_id": "c-000288", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:46:51+03:00", "call_id": "c-000289", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:46:53+03:00", "call_id": "c-000260", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-13", "talk_s": 246.1}
+{"ts": "2026-11-16T10:46:53+03:00", "call_id": "c-000285", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-13", "wait_s": 25.2}
+{"ts": "2026-11-16T10:46:57+03:00", "call_id": "c-000290", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:47:16+03:00", "call_id": "c-000265", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-15", "talk_s": 232.3}
+{"ts": "2026-11-16T10:47:16+03:00", "call_id": "c-000286", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-15", "wait_s": 48.3}
+{"ts": "2026-11-16T10:47:20+03:00", "call_id": "c-000253", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-04", "talk_s": 325.9}
+{"ts": "2026-11-16T10:47:20+03:00", "call_id": "c-000287", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-04", "wait_s": 34.4}
+{"ts": "2026-11-16T10:47:27+03:00", "call_id": "c-000274", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-02", "talk_s": 153.6}
+{"ts": "2026-11-16T10:47:27+03:00", "call_id": "c-000288", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-02", "wait_s": 36.2}
+{"ts": "2026-11-16T10:47:29+03:00", "call_id": "c-000251", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-12", "talk_s": 347.6}
+{"ts": "2026-11-16T10:47:29+03:00", "call_id": "c-000267", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-08", "talk_s": 232.2}
+{"ts": "2026-11-16T10:47:29+03:00", "call_id": "c-000289", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-12", "wait_s": 37.9}
+{"ts": "2026-11-16T10:47:29+03:00", "call_id": "c-000290", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-08", "wait_s": 32.4}
+{"ts": "2026-11-16T10:47:37+03:00", "call_id": "c-000291", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:47:39+03:00", "call_id": "c-000292", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:47:39+03:00", "call_id": "c-000293", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:47:39+03:00", "call_id": "c-000294", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:47:40+03:00", "call_id": "c-000292", "event": "abandoned", "node": "pbx-02", "queue": "general", "wait_s": 1.4}
+{"ts": "2026-11-16T10:47:40+03:00", "call_id": "c-000295", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:47:41+03:00", "call_id": "c-000296", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:47:42+03:00", "call_id": "c-000246", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-18", "talk_s": 414.2}
+{"ts": "2026-11-16T10:47:42+03:00", "call_id": "c-000291", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-18", "wait_s": 5.7}
+{"ts": "2026-11-16T10:47:43+03:00", "call_id": "c-000297", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:47:44+03:00", "call_id": "c-000298", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:47:46+03:00", "call_id": "c-000266", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-01", "talk_s": 250.4}
+{"ts": "2026-11-16T10:47:46+03:00", "call_id": "c-000293", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-01", "wait_s": 7.4}
+{"ts": "2026-11-16T10:47:49+03:00", "call_id": "c-000299", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:47:58+03:00", "call_id": "c-000278", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-05", "talk_s": 151.1}
+{"ts": "2026-11-16T10:47:58+03:00", "call_id": "c-000294", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-05", "wait_s": 18.4}
+{"ts": "2026-11-16T10:48:03+03:00", "call_id": "c-000275", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-14", "talk_s": 182.7}
+{"ts": "2026-11-16T10:48:03+03:00", "call_id": "c-000295", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-14", "wait_s": 23.8}
+{"ts": "2026-11-16T10:48:05+03:00", "call_id": "c-000300", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:48:09+03:00", "call_id": "c-000276", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-03", "talk_s": 168.6}
+{"ts": "2026-11-16T10:48:09+03:00", "call_id": "c-000296", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-03", "wait_s": 28.6}
+{"ts": "2026-11-16T10:48:10+03:00", "call_id": "c-000301", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:48:13+03:00", "call_id": "c-000302", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:48:17+03:00", "call_id": "c-000303", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:48:19+03:00", "call_id": "c-000236", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-20", "talk_s": 572.8}
+{"ts": "2026-11-16T10:48:19+03:00", "call_id": "c-000288", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-02", "talk_s": 52.1}
+{"ts": "2026-11-16T10:48:19+03:00", "call_id": "c-000297", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-02", "wait_s": 35.5}
+{"ts": "2026-11-16T10:48:19+03:00", "call_id": "c-000298", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-20", "wait_s": 34.9}
+{"ts": "2026-11-16T10:48:21+03:00", "call_id": "c-000304", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:48:24+03:00", "call_id": "c-000285", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-13", "talk_s": 91.1}
+{"ts": "2026-11-16T10:48:24+03:00", "call_id": "c-000299", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-13", "wait_s": 35.0}
+{"ts": "2026-11-16T10:48:30+03:00", "call_id": "c-000291", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-18", "talk_s": 47.5}
+{"ts": "2026-11-16T10:48:30+03:00", "call_id": "c-000300", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-18", "wait_s": 24.9}
+{"ts": "2026-11-16T10:48:30+03:00", "call_id": "c-000305", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:48:39+03:00", "call_id": "c-000306", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:48:50+03:00", "call_id": "c-000277", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-16", "talk_s": 207.2}
+{"ts": "2026-11-16T10:48:50+03:00", "call_id": "c-000301", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-16", "wait_s": 40.5}
+{"ts": "2026-11-16T10:48:58+03:00", "call_id": "c-000307", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:48:59+03:00", "call_id": "c-000308", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:49:05+03:00", "call_id": "c-000287", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-04", "talk_s": 105.2}
+{"ts": "2026-11-16T10:49:05+03:00", "call_id": "c-000302", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-04", "wait_s": 51.6}
+{"ts": "2026-11-16T10:49:13+03:00", "call_id": "c-000281", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-07", "talk_s": 157.9}
+{"ts": "2026-11-16T10:49:13+03:00", "call_id": "c-000303", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-07", "wait_s": 55.6}
+{"ts": "2026-11-16T10:49:26+03:00", "call_id": "c-000309", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:49:28+03:00", "call_id": "c-000310", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:49:29+03:00", "call_id": "c-000311", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:49:32+03:00", "call_id": "c-000296", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-03", "talk_s": 82.5}
+{"ts": "2026-11-16T10:49:32+03:00", "call_id": "c-000304", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-03", "wait_s": 70.8}
+{"ts": "2026-11-16T10:49:52+03:00", "call_id": "c-000312", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:49:55+03:00", "call_id": "c-000284", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-19", "talk_s": 190.5}
+{"ts": "2026-11-16T10:49:55+03:00", "call_id": "c-000305", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-19", "wait_s": 84.5}
+{"ts": "2026-11-16T10:49:58+03:00", "call_id": "c-000313", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:49:59+03:00", "call_id": "c-000283", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-17", "talk_s": 203.0}
+{"ts": "2026-11-16T10:49:59+03:00", "call_id": "c-000306", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-17", "wait_s": 80.3}
+{"ts": "2026-11-16T10:50:00+03:00", "call_id": "c-000314", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:50:05+03:00", "call_id": "c-000315", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:50:06+03:00", "call_id": "c-000316", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:50:07+03:00", "call_id": "c-000317", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:50:11+03:00", "call_id": "c-000318", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:50:12+03:00", "call_id": "c-000319", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:50:13+03:00", "call_id": "c-000318", "event": "abandoned", "node": "pbx-02", "queue": "billing", "wait_s": 1.9}
+{"ts": "2026-11-16T10:50:14+03:00", "call_id": "c-000279", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-10", "talk_s": 235.6}
+{"ts": "2026-11-16T10:50:14+03:00", "call_id": "c-000307", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-10", "wait_s": 75.6}
+{"ts": "2026-11-16T10:50:15+03:00", "call_id": "c-000320", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:50:17+03:00", "call_id": "c-000313", "event": "abandoned", "node": "pbx-02", "queue": "billing", "wait_s": 18.9}
+{"ts": "2026-11-16T10:50:20+03:00", "call_id": "c-000315", "event": "abandoned", "node": "pbx-01", "queue": "billing", "wait_s": 14.5}
+{"ts": "2026-11-16T10:50:30+03:00", "call_id": "c-000286", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-15", "talk_s": 193.8}
+{"ts": "2026-11-16T10:50:30+03:00", "call_id": "c-000308", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-15", "wait_s": 91.1}
+{"ts": "2026-11-16T10:50:44+03:00", "call_id": "c-000321", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:50:44+03:00", "call_id": "c-000322", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:50:45+03:00", "call_id": "c-000323", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:50:47+03:00", "call_id": "c-000298", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-20", "talk_s": 148.1}
+{"ts": "2026-11-16T10:50:47+03:00", "call_id": "c-000309", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-20", "wait_s": 81.6}
+{"ts": "2026-11-16T10:50:48+03:00", "call_id": "c-000316", "event": "abandoned", "node": "pbx-02", "queue": "tech", "wait_s": 42.2}
+{"ts": "2026-11-16T10:50:58+03:00", "call_id": "c-000312", "event": "abandoned", "node": "pbx-02", "queue": "tech", "wait_s": 66.4}
+{"ts": "2026-11-16T10:51:02+03:00", "call_id": "c-000322", "event": "abandoned", "node": "pbx-02", "queue": "general", "wait_s": 17.9}
+{"ts": "2026-11-16T10:51:05+03:00", "call_id": "c-000320", "event": "abandoned", "node": "pbx-02", "queue": "billing", "wait_s": 50.0}
+{"ts": "2026-11-16T10:51:12+03:00", "call_id": "c-000304", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-03", "talk_s": 100.5}
+{"ts": "2026-11-16T10:51:12+03:00", "call_id": "c-000310", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-03", "wait_s": 104.2}
+{"ts": "2026-11-16T10:51:14+03:00", "call_id": "c-000308", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-15", "talk_s": 43.8}
+{"ts": "2026-11-16T10:51:14+03:00", "call_id": "c-000311", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-15", "wait_s": 104.8}
+{"ts": "2026-11-16T10:51:15+03:00", "call_id": "c-000280", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-11", "talk_s": 286.0}
+{"ts": "2026-11-16T10:51:15+03:00", "call_id": "c-000314", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-11", "wait_s": 74.8}
+{"ts": "2026-11-16T10:51:15+03:00", "call_id": "c-000324", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:51:20+03:00", "call_id": "c-000294", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-05", "talk_s": 202.1}
+{"ts": "2026-11-16T10:51:20+03:00", "call_id": "c-000317", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-05", "wait_s": 72.6}
+{"ts": "2026-11-16T10:51:21+03:00", "call_id": "c-000324", "event": "abandoned", "node": "pbx-02", "queue": "tech", "wait_s": 6.0}
+{"ts": "2026-11-16T10:51:24+03:00", "call_id": "c-000325", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:51:30+03:00", "call_id": "c-000299", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-13", "talk_s": 186.0}
+{"ts": "2026-11-16T10:51:30+03:00", "call_id": "c-000319", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-13", "wait_s": 78.3}
+{"ts": "2026-11-16T10:51:33+03:00", "call_id": "c-000305", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-19", "talk_s": 98.6}
+{"ts": "2026-11-16T10:51:33+03:00", "call_id": "c-000321", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-19", "wait_s": 49.2}
+{"ts": "2026-11-16T10:51:35+03:00", "call_id": "c-000325", "event": "abandoned", "node": "pbx-02", "queue": "general", "wait_s": 11.5}
+{"ts": "2026-11-16T10:51:39+03:00", "call_id": "c-000293", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-01", "talk_s": 232.7}
+{"ts": "2026-11-16T10:51:39+03:00", "call_id": "c-000300", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-18", "talk_s": 189.1}
+{"ts": "2026-11-16T10:51:39+03:00", "call_id": "c-000323", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-18", "wait_s": 53.7}
+{"ts": "2026-11-16T10:51:40+03:00", "call_id": "c-000272", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-06", "talk_s": 437.1}
+{"ts": "2026-11-16T10:51:56+03:00", "call_id": "c-000326", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:51:56+03:00", "call_id": "c-000326", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-01", "wait_s": 0.0}
+{"ts": "2026-11-16T10:52:02+03:00", "call_id": "c-000327", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:52:02+03:00", "call_id": "c-000327", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-06", "wait_s": 0.0}
+{"ts": "2026-11-16T10:52:06+03:00", "call_id": "c-000328", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:52:16+03:00", "call_id": "c-000329", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:52:18+03:00", "call_id": "c-000330", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:52:22+03:00", "call_id": "c-000317", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-05", "talk_s": 62.4}
+{"ts": "2026-11-16T10:52:22+03:00", "call_id": "c-000328", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-05", "wait_s": 16.1}
+{"ts": "2026-11-16T10:52:22+03:00", "call_id": "c-000329", "event": "abandoned", "node": "pbx-02", "queue": "tech", "wait_s": 5.2}
+{"ts": "2026-11-16T10:52:27+03:00", "call_id": "c-000331", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:52:31+03:00", "call_id": "c-000332", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:52:32+03:00", "call_id": "c-000311", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-15", "talk_s": 78.2}
+{"ts": "2026-11-16T10:52:32+03:00", "call_id": "c-000330", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-15", "wait_s": 14.0}
+{"ts": "2026-11-16T10:52:37+03:00", "call_id": "c-000331", "event": "abandoned", "node": "pbx-02", "queue": "billing", "wait_s": 10.0}
+{"ts": "2026-11-16T10:52:37+03:00", "call_id": "c-000333", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:52:37+03:00", "call_id": "c-000334", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:52:38+03:00", "call_id": "c-000335", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:52:43+03:00", "call_id": "c-000332", "event": "abandoned", "node": "pbx-02", "queue": "general", "wait_s": 11.9}
+{"ts": "2026-11-16T10:52:46+03:00", "call_id": "c-000306", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-17", "talk_s": 166.5}
+{"ts": "2026-11-16T10:52:46+03:00", "call_id": "c-000333", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-17", "wait_s": 8.3}
+{"ts": "2026-11-16T10:52:57+03:00", "call_id": "c-000334", "event": "abandoned", "node": "pbx-02", "queue": "billing", "wait_s": 19.5}
+{"ts": "2026-11-16T10:53:00+03:00", "call_id": "c-000335", "event": "abandoned", "node": "pbx-01", "queue": "tech", "wait_s": 22.4}
+{"ts": "2026-11-16T10:53:04+03:00", "call_id": "c-000314", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-11", "talk_s": 108.7}
+{"ts": "2026-11-16T10:53:05+03:00", "call_id": "c-000336", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:53:05+03:00", "call_id": "c-000336", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:53:06+03:00", "call_id": "c-000337", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:53:10+03:00", "call_id": "c-000338", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:53:13+03:00", "call_id": "c-000339", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:53:21+03:00", "call_id": "c-000327", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-06", "talk_s": 79.4}
+{"ts": "2026-11-16T10:53:21+03:00", "call_id": "c-000337", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-06", "wait_s": 15.0}
+{"ts": "2026-11-16T10:53:29+03:00", "call_id": "c-000257", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-09", "talk_s": 670.6}
+{"ts": "2026-11-16T10:53:29+03:00", "call_id": "c-000338", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-09", "wait_s": 18.5}
+{"ts": "2026-11-16T10:53:33+03:00", "call_id": "c-000340", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:53:34+03:00", "call_id": "c-000333", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-17", "talk_s": 48.1}
+{"ts": "2026-11-16T10:53:34+03:00", "call_id": "c-000339", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-17", "wait_s": 21.1}
+{"ts": "2026-11-16T10:53:46+03:00", "call_id": "c-000301", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-16", "talk_s": 295.7}
+{"ts": "2026-11-16T10:53:46+03:00", "call_id": "c-000340", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-16", "wait_s": 12.7}
+{"ts": "2026-11-16T10:53:51+03:00", "call_id": "c-000341", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:53:55+03:00", "call_id": "c-000319", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-13", "talk_s": 145.5}
+{"ts": "2026-11-16T10:53:55+03:00", "call_id": "c-000341", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-13", "wait_s": 3.9}
+{"ts": "2026-11-16T10:53:59+03:00", "call_id": "c-000289", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-12", "talk_s": 389.8}
+{"ts": "2026-11-16T10:54:10+03:00", "call_id": "c-000297", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-02", "talk_s": 351.5}
+{"ts": "2026-11-16T10:54:15+03:00", "call_id": "c-000342", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:54:15+03:00", "call_id": "c-000342", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-12", "wait_s": 0.0}
+{"ts": "2026-11-16T10:54:19+03:00", "call_id": "c-000309", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-20", "talk_s": 211.7}
+{"ts": "2026-11-16T10:54:21+03:00", "call_id": "c-000343", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:54:21+03:00", "call_id": "c-000343", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:54:22+03:00", "call_id": "c-000336", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-11", "talk_s": 76.9}
+{"ts": "2026-11-16T10:55:02+03:00", "call_id": "c-000307", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-10", "talk_s": 288.6}
+{"ts": "2026-11-16T10:55:06+03:00", "call_id": "c-000303", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-07", "talk_s": 353.5}
+{"ts": "2026-11-16T10:55:08+03:00", "call_id": "c-000344", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:55:08+03:00", "call_id": "c-000344", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:55:16+03:00", "call_id": "c-000326", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-01", "talk_s": 200.5}
+{"ts": "2026-11-16T10:55:18+03:00", "call_id": "c-000340", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-16", "talk_s": 92.5}
+{"ts": "2026-11-16T10:55:31+03:00", "call_id": "c-000345", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:55:31+03:00", "call_id": "c-000345", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:55:31+03:00", "call_id": "c-000346", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:55:31+03:00", "call_id": "c-000346", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:55:34+03:00", "call_id": "c-000310", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-03", "talk_s": 262.1}
+{"ts": "2026-11-16T10:55:47+03:00", "call_id": "c-000330", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-15", "talk_s": 194.9}
+{"ts": "2026-11-16T10:55:54+03:00", "call_id": "c-000343", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-02", "talk_s": 92.7}
+{"ts": "2026-11-16T10:55:55+03:00", "call_id": "c-000347", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:55:55+03:00", "call_id": "c-000347", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:56:10+03:00", "call_id": "c-000348", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:56:10+03:00", "call_id": "c-000348", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-01", "wait_s": 0.0}
+{"ts": "2026-11-16T10:56:13+03:00", "call_id": "c-000349", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:56:13+03:00", "call_id": "c-000349", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-16", "wait_s": 0.0}
+{"ts": "2026-11-16T10:56:14+03:00", "call_id": "c-000339", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-17", "talk_s": 160.3}
+{"ts": "2026-11-16T10:56:18+03:00", "call_id": "c-000321", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-19", "talk_s": 285.0}
+{"ts": "2026-11-16T10:56:22+03:00", "call_id": "c-000350", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:56:22+03:00", "call_id": "c-000350", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-03", "wait_s": 0.0}
+{"ts": "2026-11-16T10:56:24+03:00", "call_id": "c-000338", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-09", "talk_s": 175.4}
+{"ts": "2026-11-16T10:56:24+03:00", "call_id": "c-000341", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-13", "talk_s": 148.3}
+{"ts": "2026-11-16T10:56:32+03:00", "call_id": "c-000337", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-06", "talk_s": 191.4}
+{"ts": "2026-11-16T10:56:32+03:00", "call_id": "c-000344", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-20", "talk_s": 83.9}
+{"ts": "2026-11-16T10:56:35+03:00", "call_id": "c-000351", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:56:35+03:00", "call_id": "c-000351", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-15", "wait_s": 0.0}
+{"ts": "2026-11-16T10:56:43+03:00", "call_id": "c-000323", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-18", "talk_s": 304.1}
+{"ts": "2026-11-16T10:56:55+03:00", "call_id": "c-000352", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:56:55+03:00", "call_id": "c-000352", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-02", "wait_s": 0.0}
+{"ts": "2026-11-16T10:56:56+03:00", "call_id": "c-000346", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-10", "talk_s": 84.8}
+{"ts": "2026-11-16T10:57:15+03:00", "call_id": "c-000353", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:57:15+03:00", "call_id": "c-000353", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-17", "wait_s": 0.0}
+{"ts": "2026-11-16T10:57:17+03:00", "call_id": "c-000354", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:57:17+03:00", "call_id": "c-000354", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-19", "wait_s": 0.0}
+{"ts": "2026-11-16T10:57:18+03:00", "call_id": "c-000355", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:57:18+03:00", "call_id": "c-000355", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-13", "wait_s": 0.0}
+{"ts": "2026-11-16T10:57:22+03:00", "call_id": "c-000342", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-12", "talk_s": 187.3}
+{"ts": "2026-11-16T10:57:26+03:00", "call_id": "c-000351", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-15", "talk_s": 51.4}
+{"ts": "2026-11-16T10:57:30+03:00", "call_id": "c-000302", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-04", "talk_s": 505.3}
+{"ts": "2026-11-16T10:57:31+03:00", "call_id": "c-000347", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-07", "talk_s": 95.4}
+{"ts": "2026-11-16T10:57:31+03:00", "call_id": "c-000356", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:57:31+03:00", "call_id": "c-000356", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-09", "wait_s": 0.0}
+{"ts": "2026-11-16T10:57:35+03:00", "call_id": "c-000345", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-11", "talk_s": 124.3}
+{"ts": "2026-11-16T10:57:38+03:00", "call_id": "c-000357", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:57:38+03:00", "call_id": "c-000357", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:57:39+03:00", "call_id": "c-000358", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:57:39+03:00", "call_id": "c-000358", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-06", "wait_s": 0.0}
+{"ts": "2026-11-16T10:57:39+03:00", "call_id": "c-000359", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:57:39+03:00", "call_id": "c-000359", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-18", "wait_s": 0.0}
+{"ts": "2026-11-16T10:57:40+03:00", "call_id": "c-000360", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:57:40+03:00", "call_id": "c-000360", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-10", "wait_s": 0.0}
+{"ts": "2026-11-16T10:57:44+03:00", "call_id": "c-000361", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:57:44+03:00", "call_id": "c-000361", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-12", "wait_s": 0.0}
+{"ts": "2026-11-16T10:57:46+03:00", "call_id": "c-000295", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-14", "talk_s": 582.2}
+{"ts": "2026-11-16T10:58:03+03:00", "call_id": "c-000362", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:58:03+03:00", "call_id": "c-000362", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-15", "wait_s": 0.0}
+{"ts": "2026-11-16T10:58:21+03:00", "call_id": "c-000363", "event": "offered", "node": "pbx-01", "queue": "tech"}
+{"ts": "2026-11-16T10:58:21+03:00", "call_id": "c-000363", "event": "answered", "node": "pbx-01", "queue": "tech", "agent": "op-04", "wait_s": 0.0}
+{"ts": "2026-11-16T10:58:28+03:00", "call_id": "c-000364", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:58:28+03:00", "call_id": "c-000364", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-07", "wait_s": 0.0}
+{"ts": "2026-11-16T10:58:31+03:00", "call_id": "c-000365", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:58:31+03:00", "call_id": "c-000365", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-11", "wait_s": 0.0}
+{"ts": "2026-11-16T10:58:44+03:00", "call_id": "c-000361", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-12", "talk_s": 60.2}
+{"ts": "2026-11-16T10:58:57+03:00", "call_id": "c-000290", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-08", "talk_s": 687.4}
+{"ts": "2026-11-16T10:58:58+03:00", "call_id": "c-000366", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:58:58+03:00", "call_id": "c-000366", "event": "answered", "node": "pbx-02", "queue": "general", "agent": "op-14", "wait_s": 0.0}
+{"ts": "2026-11-16T10:59:06+03:00", "call_id": "c-000367", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:59:06+03:00", "call_id": "c-000367", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-12", "wait_s": 0.0}
+{"ts": "2026-11-16T10:59:07+03:00", "call_id": "c-000368", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:59:07+03:00", "call_id": "c-000368", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-08", "wait_s": 0.0}
+{"ts": "2026-11-16T10:59:17+03:00", "call_id": "c-000328", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-05", "talk_s": 414.9}
+{"ts": "2026-11-16T10:59:18+03:00", "call_id": "c-000348", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-01", "talk_s": 187.6}
+{"ts": "2026-11-16T10:59:19+03:00", "call_id": "c-000369", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:59:19+03:00", "call_id": "c-000369", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-05", "wait_s": 0.0}
+{"ts": "2026-11-16T10:59:22+03:00", "call_id": "c-000370", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:59:22+03:00", "call_id": "c-000370", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-01", "wait_s": 0.0}
+{"ts": "2026-11-16T10:59:24+03:00", "call_id": "c-000357", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-20", "talk_s": 106.2}
+{"ts": "2026-11-16T10:59:25+03:00", "call_id": "c-000371", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:59:25+03:00", "call_id": "c-000371", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-20", "wait_s": 0.0}
+{"ts": "2026-11-16T10:59:31+03:00", "call_id": "c-000354", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-19", "talk_s": 134.0}
+{"ts": "2026-11-16T10:59:32+03:00", "call_id": "c-000372", "event": "offered", "node": "pbx-02", "queue": "billing"}
+{"ts": "2026-11-16T10:59:32+03:00", "call_id": "c-000372", "event": "answered", "node": "pbx-02", "queue": "billing", "agent": "op-19", "wait_s": 0.0}
+{"ts": "2026-11-16T10:59:35+03:00", "call_id": "c-000373", "event": "offered", "node": "pbx-01", "queue": "general"}
+{"ts": "2026-11-16T10:59:43+03:00", "call_id": "c-000374", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T10:59:45+03:00", "call_id": "c-000375", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:59:51+03:00", "call_id": "c-000363", "event": "ended", "node": "pbx-01", "queue": "tech", "agent": "op-04", "talk_s": 90.2}
+{"ts": "2026-11-16T10:59:51+03:00", "call_id": "c-000373", "event": "answered", "node": "pbx-01", "queue": "general", "agent": "op-04", "wait_s": 16.1}
+{"ts": "2026-11-16T10:59:52+03:00", "call_id": "c-000376", "event": "offered", "node": "pbx-02", "queue": "general"}
+{"ts": "2026-11-16T10:59:54+03:00", "call_id": "c-000377", "event": "offered", "node": "pbx-01", "queue": "billing"}
+{"ts": "2026-11-16T10:59:58+03:00", "call_id": "c-000378", "event": "offered", "node": "pbx-02", "queue": "tech"}
+{"ts": "2026-11-16T11:00:07+03:00", "call_id": "c-000350", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-03", "talk_s": 225.4}
+{"ts": "2026-11-16T11:00:07+03:00", "call_id": "c-000374", "event": "answered", "node": "pbx-02", "queue": "tech", "agent": "op-03", "wait_s": 24.4}
+{"ts": "2026-11-16T11:00:09+03:00", "call_id": "c-000360", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-10", "talk_s": 148.4}
+{"ts": "2026-11-16T11:00:09+03:00", "call_id": "c-000375", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-10", "wait_s": 23.6}
+{"ts": "2026-11-16T11:00:17+03:00", "call_id": "c-000376", "event": "abandoned", "node": "pbx-02", "queue": "general", "wait_s": 25.0}
+{"ts": "2026-11-16T11:00:22+03:00", "call_id": "c-000359", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-18", "talk_s": 162.8}
+{"ts": "2026-11-16T11:00:22+03:00", "call_id": "c-000377", "event": "answered", "node": "pbx-01", "queue": "billing", "agent": "op-18", "wait_s": 28.0}
+{"ts": "2026-11-16T11:00:23+03:00", "call_id": "c-000378", "event": "abandoned", "node": "pbx-02", "queue": "tech", "wait_s": 24.5}
+{"ts": "2026-11-16T11:00:53+03:00", "call_id": "c-000358", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-06", "talk_s": 193.9}
+{"ts": "2026-11-16T11:01:08+03:00", "call_id": "c-000372", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-19", "talk_s": 96.3}
+{"ts": "2026-11-16T11:01:27+03:00", "call_id": "c-000362", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-15", "talk_s": 203.7}
+{"ts": "2026-11-16T11:01:33+03:00", "call_id": "c-000353", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-17", "talk_s": 257.8}
+{"ts": "2026-11-16T11:01:37+03:00", "call_id": "c-000367", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-12", "talk_s": 151.1}
+{"ts": "2026-11-16T11:01:40+03:00", "call_id": "c-000355", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-13", "talk_s": 261.6}
+{"ts": "2026-11-16T11:01:44+03:00", "call_id": "c-000373", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-04", "talk_s": 112.6}
+{"ts": "2026-11-16T11:01:59+03:00", "call_id": "c-000371", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-20", "talk_s": 153.3}
+{"ts": "2026-11-16T11:02:05+03:00", "call_id": "c-000366", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-14", "talk_s": 186.4}
+{"ts": "2026-11-16T11:02:11+03:00", "call_id": "c-000368", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-08", "talk_s": 183.4}
+{"ts": "2026-11-16T11:02:20+03:00", "call_id": "c-000364", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-07", "talk_s": 231.3}
+{"ts": "2026-11-16T11:02:21+03:00", "call_id": "c-000365", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-11", "talk_s": 229.8}
+{"ts": "2026-11-16T11:02:32+03:00", "call_id": "c-000352", "event": "ended", "node": "pbx-02", "queue": "general", "agent": "op-02", "talk_s": 336.9}
+{"ts": "2026-11-16T11:03:00+03:00", "call_id": "c-000375", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-10", "talk_s": 170.8}
+{"ts": "2026-11-16T11:03:07+03:00", "call_id": "c-000377", "event": "ended", "node": "pbx-01", "queue": "billing", "agent": "op-18", "talk_s": 164.4}
+{"ts": "2026-11-16T11:03:12+03:00", "call_id": "c-000374", "event": "ended", "node": "pbx-02", "queue": "tech", "agent": "op-03", "talk_s": 184.9}
+{"ts": "2026-11-16T11:03:50+03:00", "call_id": "c-000356", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-09", "talk_s": 379.2}
+{"ts": "2026-11-16T11:04:01+03:00", "call_id": "c-000349", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-16", "talk_s": 467.8}
+{"ts": "2026-11-16T11:04:10+03:00", "call_id": "c-000370", "event": "ended", "node": "pbx-02", "queue": "billing", "agent": "op-01", "talk_s": 288.4}
+{"ts": "2026-11-16T11:07:15+03:00", "call_id": "c-000369", "event": "ended", "node": "pbx-01", "queue": "general", "agent": "op-05", "talk_s": 476.4}
