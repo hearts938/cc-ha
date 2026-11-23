@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: cc-api
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["api-01:8080", "api-02:8080"]
+
+# Правила оповещений (проект): недоступность экземпляра более 1 мин,
+# рост доли отклонённых событий, уровень сервиса ниже 80 %.
