@@ -1,0 +1,17 @@
+[Unit]
+Description=CTI-API контакт-центра ({{ inventory_hostname }})
+After=network-online.target
+
+[Service]
+User=cc-api
+WorkingDirectory={{ app_dir }}
+Environment=CC_PORT={{ cc_port }}
+Environment=CC_NODE={{ inventory_hostname }}
+Environment=CC_JOURNAL=/var/lib/cc-api/journal.jsonl
+Environment=CC_DRAIN={{ drain }}
+ExecStart=/usr/bin/python3 -m app.cc_api
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

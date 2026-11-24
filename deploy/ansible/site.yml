@@ -1,0 +1,66 @@
+- name: Поочерёдное обновление сервиса CTI-API
+  hosts: api
+  become: true
+  serial: 1                 # узлы обновляются по одному
+  vars:
+    src_dir: "{{ playbook_dir }}/../.."
+    # drain_file (/run/cc-api.drain) и use_systemd (true) могут быть
+    # переопределены в перечне узлов, например для учебной проверки.
+    drain: "{{ drain_file | default('/run/cc-api.drain') }}"
+  tasks:
+    - name: Вывести экземпляр из балансировки (режим drain)
+      ansible.builtin.file:
+        path: "{{ drain }}"
+        state: touch
+        mode: "0644"
+
+    - name: Дождаться завершения текущих запросов
+      ansible.builtin.pause:
+        seconds: 5
+      when: not ansible_check_mode
+
+    - name: Создать каталог приложения
+      ansible.builtin.file:
+        path: "{{ app_dir }}"
+        state: directory
+        mode: "0755"
+
+    - name: Скопировать код сервиса
+      ansible.builtin.copy:
+        src: "{{ src_dir }}/app/"
+        dest: "{{ app_dir }}/app/"
+        mode: "0644"
+      notify: Перезапустить cc-api
+
+    - name: Разместить описание службы systemd
+      ansible.builtin.template:
+        src: templates/cc-api.service.j2
+        dest: "{{ unit_dir | default('/etc/systemd/system') }}/cc-api.service"
+        mode: "0644"
+      notify: Перезапустить cc-api
+
+    - name: Применить изменения до проверки узла
+      ansible.builtin.meta: flush_handlers
+
+    - name: Вернуть экземпляр в балансировку
+      ansible.builtin.file:
+        path: "{{ drain }}"
+        state: absent
+
+    - name: Проверить работоспособность узла
+      ansible.builtin.uri:
+        url: "http://127.0.0.1:{{ cc_port }}/healthz"
+        return_content: true
+      register: health
+      retries: 10
+      delay: 3
+      until: health.status == 200
+      when: not ansible_check_mode
+
+  handlers:
+    - name: Перезапустить cc-api
+      ansible.builtin.systemd_service:
+        name: cc-api
+        state: restarted
+        daemon_reload: true
+      when: use_systemd | default(true) | bool

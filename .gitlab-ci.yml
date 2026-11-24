@@ -1,0 +1,25 @@
+# Проект конвейера CI/CD (в учебной работе не запускался).
+stages: [test, build, deploy]
+
+test:
+  stage: test
+  image: python:3.12-slim
+  script:
+    - pip install pytest
+    - python3 -m pytest -q
+    - python3 -m app.generate_calls --seed 7 > calls.jsonl
+    - python3 -m app.cc_report calls.jsonl
+
+build:
+  stage: build
+  image: docker:27
+  services: [docker:27-dind]
+  script:
+    - docker build -f deploy/Dockerfile -t $CI_REGISTRY_IMAGE:$CI_COMMIT_SHORT_SHA .
+    - docker push $CI_REGISTRY_IMAGE:$CI_COMMIT_SHORT_SHA
+
+deploy:
+  stage: deploy
+  when: manual
+  script:
+    - ansible-playbook -i deploy/ansible/inventory.ini deploy/ansible/site.yml
