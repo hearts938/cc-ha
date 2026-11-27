@@ -47,12 +47,11 @@ SELECT operator_id, '2026-11-16 09:00+03', '2026-11-16 18:00+03'
 FROM operator;
 
 INSERT INTO node (name, role, address) VALUES
-    ('sbc-01', 'sbc', '10.20.10.21'),
     ('pbx-01', 'pbx', '10.20.20.11'), ('pbx-02', 'pbx', '10.20.20.12'),
     ('api-01', 'api', '10.20.20.21'), ('api-02', 'api', '10.20.20.22'),
     ('lb-01', 'lb', '10.20.10.11'), ('lb-02', 'lb', '10.20.10.12'),
     ('db-01', 'db', '10.20.30.11'), ('db-02', 'db', '10.20.30.12'),
-    ('mon-01', 'mon', '10.20.40.11');
+    ('mon-01', 'mon', '10.20.40.11'), ('rec-01', 'db', '10.20.30.21');
 
 INSERT INTO node_incident (node_id, started_at, ended_at, description)
 SELECT node_id, '2026-11-16 10:20+03', '2026-11-16 10:35+03',

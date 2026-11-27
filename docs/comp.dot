@@ -1,0 +1,34 @@
+digraph C {
+graph [rankdir=TB, fontname="Liberation Sans", nodesep=0.3, ranksep=0.55, pad=0.2];
+node [fontname="Liberation Sans", fontsize=11, shape=box, style=rounded];
+edge [fontname="Liberation Sans", fontsize=9.5];
+client [label="Клиент", style=bold, shape=box];
+carrier [label="Оператор связи\n(SIP-транк)", style=bold, shape=box];
+lb [label="Балансировщик SIP\n(Kamailio, dispatcher)"];
+pbx1 [label="pbx-01\nAsterisk: IVR, очереди"];
+pbx2 [label="pbx-02\nAsterisk: IVR, очереди"];
+ops [label="Рабочие места операторов\n(софтфон, веб-CRM)", style=bold, shape=box];
+ng [label="Балансировщик HTTP\n(nginx)"];
+api1 [label="api-01\nCTI-API"];
+api2 [label="api-02\nCTI-API"];
+j [label="Журнал событий\n(JSON Lines)", shape=cylinder, style=""];
+rep [label="Обработчик журнала\n(cc_report)"];
+db [label="PostgreSQL\n(вызовы, обращения)", shape=cylinder, style=""];
+mon [label="Prometheus /\nоповещения"];
+client -> carrier [label="вызов"];
+carrier -> lb [label="SIP"];
+lb -> pbx1 [label="SIP"]; lb -> pbx2 [label="SIP"];
+pbx1 -> ops [label="SIP/RTP"]; pbx2 -> ops;
+pbx1 -> ng [label="события\nHTTP POST"]; pbx2 -> ng;
+ng -> api1; ng -> api2;
+api1 -> j; api2 -> j;
+j -> rep;
+rep -> db [label="показатели"];
+ops -> db [label="карточка\nклиента", dir=both];
+mon -> api1 [label="/metrics", style=dashed]; mon -> api2 [style=dashed];
+rep -> mon [label="SL, отказы", style=dashed];
+{rank=same; pbx1; pbx2}
+{rank=same; api1; api2}
+{rank=same; client; carrier; lb}
+{rank=same; j; mon}
+}

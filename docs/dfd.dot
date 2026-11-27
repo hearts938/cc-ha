@@ -1,0 +1,43 @@
+digraph DFD {
+graph [rankdir=TB, fontname="Liberation Sans", nodesep=0.45, ranksep=0.8, pad=0.2];
+node [fontname="Liberation Sans", fontsize=11];
+edge [fontname="Liberation Sans", fontsize=9.5];
+// внешние сущности
+client [shape=box, style=bold, label="Клиент"];
+carrier [shape=box, style=bold, label="Оператор связи\n(SIP-транк)"];
+oper [shape=box, style=bold, label="Оператор\nконтакт-центра"];
+l2 [shape=box, style=bold, label="Специалист\n2-й линии"];
+eng [shape=box, style=bold, label="Инженер\nэксплуатации"];
+mgr [shape=box, style=bold, label="Руководитель /\nзаказчик"];
+// процессы
+p1 [shape=box, style=rounded, label="1. Приём и\nбалансировка вызова"];
+p2 [shape=box, style=rounded, label="2. IVR и маршрутизация\nпо навыкам"];
+p3 [shape=box, style=rounded, label="3. Обработка\nобращения"];
+p4 [shape=box, style=rounded, label="4. Регистрация\nсобытий (CTI-API)"];
+p5 [shape=box, style=rounded, label="5. Расчёт показателей\nи контроль узлов"];
+// хранилища
+d1 [shape=record, label="{D1|Журнал событий\nвызовов (JSONL)}"];
+d2 [shape=record, label="{D2|БД: клиенты, вызовы,\nобращения (PostgreSQL)}"];
+d3 [shape=record, label="{D3|Записи\nразговоров}"];
+d4 [shape=record, label="{D4|Метрики узлов\n(Prometheus)}"];
+client -> carrier [label="голосовой вызов"];
+carrier -> p1 [label="SIP INVITE, RTP"];
+p1 -> p2 [label="вызов на\nисправный узел"];
+p1 -> p4 [label="события\noffered/failed"];
+p2 -> oper [label="вызов +\nкарточка клиента"];
+p2 -> p4 [label="answered/\nabandoned"];
+d2 -> p2 [label="навыки, сегмент"];
+oper -> p3 [label="результат\nразговора"];
+p3 -> l2 [label="эскалация"];
+l2 -> p3 [label="решение"];
+p3 -> d2 [label="обращение"];
+p3 -> d3 [label="запись"];
+p3 -> p4 [label="ended"];
+p4 -> d1 [label="события"];
+d1 -> p5 [label="журнал"];
+p5 -> d2 [label="загрузка\nвызовов"];
+d4 -> p5 [label="состояние\nузлов"];
+p5 -> eng [label="оповещение\nоб отказе"];
+p5 -> mgr [label="отчёт SL, потери"];
+eng -> p1 [label="вывод/возврат\nузла (drain)"];
+}

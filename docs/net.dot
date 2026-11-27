@@ -1,0 +1,44 @@
+digraph N {
+graph [rankdir=TB, fontname="Liberation Sans", fontsize=11, nodesep=0.3, ranksep=0.5, pad=0.2, compound=true, newrank=true];
+node [fontname="Liberation Sans", fontsize=10, shape=box];
+edge [fontname="Liberation Sans", fontsize=9, arrowsize=0.7];
+carrier [label="Оператор связи\nSIP-транк, 60 линий", style=bold];
+subgraph cluster_lb { label="Сегмент балансировки 10.20.10.0/24"; style=dashed;
+  vip [label="Общий адрес 10.20.10.10\n(VRRP, keepalived)", shape=ellipse];
+  lb1 [label="lb-01  10.20.10.11\nKamailio, nginx, keepalived"];
+  lb2 [label="lb-02  10.20.10.12\nKamailio, nginx, keepalived"];
+}
+subgraph cluster_app { label="Сегмент приложений 10.20.20.0/24"; style=dashed;
+  pbx1 [label="pbx-01  10.20.20.11\nAsterisk: IVR, очереди"];
+  pbx2 [label="pbx-02  10.20.20.12\nAsterisk: IVR, очереди"];
+  api1 [label="api-01  10.20.20.21\nDocker: CTI-API"];
+  api2 [label="api-02  10.20.20.22\nDocker: CTI-API"];
+}
+subgraph cluster_ops { label="Сегмент операторов 10.20.50.0/24"; style=dashed;
+  ops [label="40 рабочих мест\nсофтфон + веб-CRM"];
+}
+subgraph cluster_db { label="Сегмент данных 10.20.30.0/24"; style=dashed;
+  db1 [label="db-01  10.20.30.11\nPostgreSQL 16 (основной)\nPatroni, etcd"];
+  db2 [label="db-02  10.20.30.12\nPostgreSQL 16 (реплика)\nPatroni, etcd"];
+  rec [label="rec-01  10.20.30.21\nхранилище записей"];
+}
+subgraph cluster_mgmt { label="Сегмент управления 10.20.40.0/24"; style=dashed;
+  mon [label="mon-01  10.20.40.11\nPrometheus, Grafana,\nAlertmanager, etcd"];
+  ci [label="ci-01  10.20.40.12\nGitLab Runner, реестр\nобразов, Ansible"];
+  bk [label="backup-01  10.20.40.13\nрезервные копии"];
+}
+carrier -> vip [label="SIP/RTP"];
+vip -> lb1 [dir=none, style=bold, label="активный"]; vip -> lb2 [dir=none, style=dashed, label="резерв"];
+lb1 -> pbx1 [label="SIP"]; lb1 -> pbx2 [label="SIP"];
+lb1 -> api1 [label="HTTP"]; lb1 -> api2 [label="HTTP"];
+pbx1 -> ops [label="SIP/RTP", dir=both]; pbx2 -> ops [dir=both];
+api1 -> db1 [label="SQL"]; api2 -> db1 [label="SQL"];
+db1 -> db2 [label="репликация"];
+pbx2 -> rec [label="записи"];
+db1 -> bk [label="копии, WAL", style=dashed, constraint=false];
+mon -> api2 [style=dashed, label="опрос /metrics", constraint=false];
+ci -> api2 [style=dashed, label="Ansible", constraint=false];
+{rank=same; lb1; lb2}
+{rank=same; pbx1; pbx2; api1; api2; mon}
+{rank=same; db1; db2; rec; ci; bk}
+}
